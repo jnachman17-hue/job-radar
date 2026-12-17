@@ -1,0 +1,956 @@
+[
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Kalshi",
+  "slug": "kalshi"
+ },
+ {
+  "ats": "smartrecruiters",
+  "fails": 0,
+  "name": "StepStone Group",
+  "slug": "stepstonegroup"
+ },
+ {
+  "ats": "workday",
+  "fails": 4,
+  "host": "morningstar.wd5.myworkdayjobs.com",
+  "name": "Morningstar",
+  "site": "Morningstar",
+  "tenant": "morningstar"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Affirm",
+  "slug": "affirm"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Polymarket",
+  "slug": "polymarket"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Robinhood",
+  "slug": "robinhood"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Coinbase",
+  "slug": "coinbase"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Gemini",
+  "slug": "gemini"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Circle",
+  "slug": "circle"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Paxos",
+  "slug": "paxos"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Galaxy Digital",
+  "slug": "galaxy"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Jump Trading",
+  "slug": "jumptrading"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Jane Street",
+  "slug": "janestreet"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Optiver",
+  "slug": "optiver"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "IMC Trading",
+  "slug": "imc"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Flow Traders",
+  "slug": "flowtraders"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Virtu Financial",
+  "slug": "virtu"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Akuna Capital",
+  "slug": "akunacapital"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Fireblocks",
+  "slug": "fireblocks"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Nasdaq",
+  "slug": "nasdaq"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Public",
+  "slug": "public"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Stripe",
+  "slug": "stripe"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Plaid",
+  "slug": "plaid"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Ramp",
+  "slug": "ramp"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Brex",
+  "slug": "brex"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Mercury",
+  "slug": "mercury"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Chime",
+  "slug": "chime"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "SoFi",
+  "slug": "sofi"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Betterment",
+  "slug": "betterment"
+ },
+ {
+  "ats": "lever",
+  "fails": 0,
+  "name": "Wealthfront",
+  "slug": "wealthfront"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Carta",
+  "slug": "carta"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "CAIS",
+  "slug": "cais"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Titan",
+  "slug": "titan"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Clearwater Analytics",
+  "slug": "clearwater"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "AlphaSense",
+  "slug": "alphasense"
+ },
+ {
+  "ats": "workday",
+  "fails": 0,
+  "host": "broadridge.wd5.myworkdayjobs.com",
+  "name": "Broadridge",
+  "site": "Careers",
+  "tenant": "broadridge"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Modern Treasury",
+  "slug": "moderntreasury"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Melio",
+  "slug": "melio"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Bill.com",
+  "slug": "billcom"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Capchase",
+  "slug": "capchase"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Upstart",
+  "slug": "upstart"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Pagaya",
+  "slug": "pagaya"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Socure",
+  "slug": "socure"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Alloy",
+  "slug": "alloy"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Unit",
+  "slug": "unit"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Treasury Prime",
+  "slug": "treasuryprime"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Column",
+  "slug": "column"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Persona",
+  "slug": "persona"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Sardine",
+  "slug": "sardine"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Rogo",
+  "slug": "rogo"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Juniper Square",
+  "slug": "junipersquare"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Chronograph",
+  "slug": "chronograph"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "HPS Investment Partners",
+  "slug": "hpsinvestmentpartners"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "General Atlantic",
+  "slug": "generalatlantic"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Adams Street Partners",
+  "slug": "adamsstreetpartners"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Pantheon",
+  "slug": "pantheon"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Lexington Partners",
+  "slug": "lexingtonpartners"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "AQR Capital Management",
+  "slug": "aqr"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Point72",
+  "slug": "point72"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "ExodusPoint",
+  "slug": "exoduspoint"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Schonfeld",
+  "slug": "schonfeld"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Man Group",
+  "slug": "mangroup"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Marshall Wace",
+  "slug": "marshallwace"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Lone Pine Capital",
+  "slug": "lonepinecapital"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Aksia",
+  "slug": "aksia"
+ },
+ {
+  "ats": "lever",
+  "fails": 0,
+  "name": "Callan",
+  "slug": "callan"
+ },
+ {
+  "ats": "smartrecruiters",
+  "fails": 0,
+  "name": "FS Investments",
+  "slug": "fsinvestments"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Insight Partners",
+  "slug": "insight"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Bessemer Venture Partners",
+  "slug": "bessemerventurepartners"
+ },
+ {
+  "ats": "smartrecruiters",
+  "fails": 0,
+  "name": "Stifel",
+  "slug": "stifel"
+ },
+ {
+  "ats": "lever",
+  "fails": 0,
+  "name": "Oliver Wyman",
+  "slug": "oliverwyman"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Third Bridge",
+  "slug": "thirdbridge"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "AlphaSights",
+  "slug": "alphasights"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Guidepoint",
+  "slug": "guidepoint"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Coleman Research",
+  "slug": "colemanresearch"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Crescent Capital",
+  "slug": "crescent"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Audax Group",
+  "slug": "audaxgroup"
+ },
+ {
+  "ats": "smartrecruiters",
+  "fails": 0,
+  "name": "TA Associates",
+  "slug": "taassociates"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Oak Hill Advisors",
+  "slug": "oakhilladvisors"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Ariel Investments",
+  "slug": "arielinvestments"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "William Blair",
+  "slug": "williamblair"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Harris Associates",
+  "slug": "harrisassociates"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "GCM Grosvenor",
+  "slug": "gcmgrosvenor"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "GTCR",
+  "slug": "gtcr"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Earnest Partners",
+  "slug": "earnest"
+ },
+ {
+  "ats": "lever",
+  "fails": 0,
+  "name": "Greenlight",
+  "slug": "greenlight"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Block",
+  "slug": "block"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Acorns",
+  "slug": "acorns"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Dave",
+  "slug": "dave"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Current",
+  "slug": "current"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Wise",
+  "slug": "wise"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Monzo",
+  "slug": "monzo"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "N26",
+  "slug": "n26"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Nubank",
+  "slug": "nubank"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Lithic",
+  "slug": "lithic"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Highnote",
+  "slug": "highnote"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Galileo",
+  "slug": "galileo"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Adyen",
+  "slug": "adyen"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Payoneer",
+  "slug": "payoneer"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Expensify",
+  "slug": "expensify"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Rho",
+  "slug": "rho"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Novo",
+  "slug": "novo"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Found",
+  "slug": "found"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Pipe Technologies",
+  "slug": "pipetechnologies"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Clearco",
+  "slug": "clearco"
+ },
+ {
+  "ats": "lever",
+  "fails": 0,
+  "name": "StartEngine",
+  "slug": "startengine"
+ },
+ {
+  "ats": "lever",
+  "fails": 0,
+  "name": "AngelList",
+  "slug": "angellist"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "EquityZen",
+  "slug": "equityzen"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Sydecar",
+  "slug": "sydecar"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Dealpath",
+  "slug": "dealpath"
+ },
+ {
+  "ats": "lever",
+  "fails": 0,
+  "name": "Cherre",
+  "slug": "cherre"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Mantle",
+  "slug": "mantle"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "YipitData",
+  "slug": "yipitdata"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Similarweb",
+  "slug": "similarweb"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Consumer Edge",
+  "slug": "consumeredge"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Trepp",
+  "slug": "trepp"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "RCLCO",
+  "slug": "rclco"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Novig",
+  "slug": "novig"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "OKX",
+  "slug": "okx"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Consensys",
+  "slug": "consensys"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Ripple",
+  "slug": "ripple"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Jito Labs",
+  "slug": "jito-labs"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Ava Labs",
+  "slug": "ava-labs"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "a16z crypto",
+  "slug": "a16z-crypto"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Paradigm",
+  "slug": "paradigm"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "B2C2",
+  "slug": "b2c2"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Keyrock",
+  "slug": "keyrock"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "FalconX",
+  "slug": "falconx"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "BitGo",
+  "slug": "bitgo"
+ },
+ {
+  "ats": "lever",
+  "fails": 0,
+  "name": "MoonPay",
+  "slug": "moonpay"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Clear Street",
+  "slug": "clearstreet"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Alpaca",
+  "slug": "alpaca"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "DriveWealth",
+  "slug": "drivewealth"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Atomic Invest",
+  "slug": "atomic-invest"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Stash Invest",
+  "slug": "stashinvest"
+ },
+ {
+  "ats": "smartrecruiters",
+  "fails": 0,
+  "name": "M1 Finance",
+  "slug": "m1finance"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Range",
+  "slug": "range"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Altruist",
+  "slug": "altruist"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Vise",
+  "slug": "vise"
+ },
+ {
+  "ats": "ashby",
+  "fails": 0,
+  "name": "Hebbia AI",
+  "slug": "hebbia-ai"
+ },
+ {
+  "ats": "smartrecruiters",
+  "fails": 0,
+  "name": "Bluesheets",
+  "slug": "bluesheets"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Engineers Gate",
+  "slug": "engineersgate"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Squarepoint Capital",
+  "slug": "squarepointcapital"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Qube Research & Technologies",
+  "slug": "quberesearchandtechnologies"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Tower Research Capital",
+  "slug": "towerresearchcapital"
+ },
+ {
+  "ats": "lever",
+  "fails": 0,
+  "name": "Belvedere Trading",
+  "slug": "belvederetrading"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Geneva Trading",
+  "slug": "genevatrading"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "TransMarket Group",
+  "slug": "transmarketgroup"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Highland Capital",
+  "slug": "highland"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Battery Ventures",
+  "slug": "batteryventures"
+ },
+ {
+  "ats": "lever",
+  "fails": 0,
+  "name": "GMO",
+  "slug": "gmo"
+ },
+ {
+  "ats": "smartrecruiters",
+  "fails": 0,
+  "name": "Northwestern Mutual",
+  "slug": "northwesternmutual"
+ },
+ {
+  "ats": "smartrecruiters",
+  "fails": 0,
+  "name": "Athene",
+  "slug": "athene"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Lincoln Financial",
+  "slug": "lincoln"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Yale Investments Office",
+  "slug": "yaleinvestmentsoffice"
+ },
+ {
+  "ats": "greenhouse",
+  "fails": 0,
+  "name": "Lincoln International",
+  "slug": "lincolninternational"
+ },
+ {
+  "ats": "workday",
+  "fails": 0,
+  "host": "cdpq.wd10.myworkdayjobs.com",
+  "name": "CDPQ",
+  "site": "Cdpq",
+  "tenant": "cdpq"
+ },
+ {
+  "ats": "smartrecruiters",
+  "fails": 0,
+  "name": "Clark Davis Associates",
+  "slug": "clarkdavisassociates"
+ }
+]

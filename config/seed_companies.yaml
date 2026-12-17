@@ -1,0 +1,662 @@
+# Starting points only. The discover job finds each company's public job board
+# by itself, and keeps adding companies that the broad job feed surfaces. You
+# never have to maintain this list, but you can add names any time.
+
+# If you see a posting on a company's Workday site, paste any URL from that
+# site here and it will be tracked from then on.
+workday_urls: []
+#  - name: Neuberger Berman
+#    url: https://<tenant>.wd1.myworkdayjobs.com/en-US/<Site>/job/...
+
+companies:
+  # --- Core targets
+  - Kalshi
+  - Prospect Capital
+  - Neuberger Berman
+  - TMX Group
+  - PineBridge Investments
+  - StepStone Group
+  - Bailard
+  - Morningstar
+  - Memorial Sloan Kettering
+  - Voya Financial
+  - Affirm
+  # --- Prediction markets, trading, crypto
+  - Polymarket
+  - Robinhood
+  - Coinbase
+  - Kraken
+  - Gemini
+  - Circle
+  - Paxos
+  - Anchorage Digital
+  - Galaxy Digital
+  - Jump Trading
+  - Jane Street
+  - Hudson River Trading
+  - Optiver
+  - IMC Trading
+  - DRW
+  - Susquehanna International Group
+  - Flow Traders
+  - Virtu Financial
+  - Akuna Capital
+  - Peak6
+  - Wintermute
+  - Fireblocks
+  - Chainalysis
+  - CME Group
+  - Cboe Global Markets
+  - Nasdaq
+  - Intercontinental Exchange
+  - Tradeweb
+  - MarketAxess
+  - Interactive Brokers
+  - Webull
+  - Public
+  # --- Fintech
+  - Stripe
+  - Plaid
+  - Ramp
+  - Brex
+  - Mercury
+  - Chime
+  - SoFi
+  - Betterment
+  - Wealthfront
+  - Addepar
+  - Carta
+  - iCapital
+  - CAIS
+  - Titan
+  - Arcesium
+  - Clearwater Analytics
+  - Enfusion
+  - AlphaSense
+  - Tegus
+  - PitchBook
+  - Preqin
+  - Moody's
+  - S&P Global
+  - Morningstar DBRS
+  - KBRA
+  - Fitch Ratings
+  - MSCI
+  - FactSet
+  - Bloomberg
+  - Broadridge
+  - SS&C Technologies
+  - Envestnet
+  - Orion
+  - Yieldstreet
+  - Moov
+  - Modern Treasury
+  - Bilt Rewards
+  - Marqeta
+  - Melio
+  - Bill.com
+  - Pipe
+  - Arc
+  - Rippling
+  - Capchase
+  - Petal
+  - Esusu
+  - Navan
+  - Klarna
+  - Upstart
+  - LendingClub
+  - Pagaya
+  - Socure
+  - Alloy
+  - Unit
+  - Treasury Prime
+  - Column
+  - Persona
+  - Sardine
+  - Hebbia
+  - Rogo
+  - Brightwave
+  - Daloopa
+  - Canoe
+  - Allvue Systems
+  - Juniper Square
+  - Chronograph
+  - Cobalt
+  # --- Asset managers, private markets, credit
+  - Blackstone
+  - KKR
+  - Apollo Global Management
+  - Ares Management
+  - Carlyle
+  - Blue Owl Capital
+  - HPS Investment Partners
+  - Golub Capital
+  - Sixth Street
+  - Oaktree Capital
+  - Brookfield
+  - TPG
+  - General Atlantic
+  - Warburg Pincus
+  - Hamilton Lane
+  - Adams Street Partners
+  - Pantheon
+  - Partners Group
+  - Coller Capital
+  - Lexington Partners
+  - Portfolio Advisors
+  - Siguler Guff
+  - Churchill Asset Management
+  - Monroe Capital
+  - Antares Capital
+  - Fortress Investment Group
+  - Cerberus Capital
+  - Angelo Gordon
+  - Marathon Asset Management
+  - Benefit Street Partners
+  - Owl Rock
+  - Barings
+  - Nuveen
+  - TIAA
+  - PGIM
+  - MetLife Investment Management
+  - AllianceBernstein
+  - Lazard Asset Management
+  - Franklin Templeton
+  - Invesco
+  - BlackRock
+  - Vanguard
+  - Fidelity Investments
+  - T. Rowe Price
+  - Wellington Management
+  - Capital Group
+  - PIMCO
+  - Western Asset
+  - Loomis Sayles
+  - Natixis Investment Managers
+  - State Street
+  - BNY
+  - Northern Trust
+  - Federated Hermes
+  - Janus Henderson
+  - Columbia Threadneedle
+  - Dimensional Fund Advisors
+  - AQR Capital Management
+  - Two Sigma
+  - D. E. Shaw
+  - Bridgewater Associates
+  - Point72
+  - Millennium Management
+  - Citadel
+  - Balyasny Asset Management
+  - ExodusPoint
+  - Schonfeld
+  - Man Group
+  - Marshall Wace
+  - Tudor Investment
+  - Elliott Management
+  - Third Point
+  - Viking Global
+  - Tiger Global
+  - Coatue
+  - Lone Pine Capital
+  - Maverick Capital
+  - Jefferies
+  - Houlihan Lokey
+  - Evercore
+  - Guggenheim Partners
+  - Cambridge Associates
+  - Mercer
+  - Aksia
+  - Albourne
+  - Callan
+  - NEPC
+  - Verition Fund Management
+  - Silver Point Capital
+  - Davidson Kempner
+  - Canyon Partners
+  - King Street Capital
+  - Arena Investors
+  - Fifth Street
+  - Trinity Capital
+  - Hercules Capital
+  - Main Street Capital
+  - FS Investments
+  - Blue Torch Capital
+  - Vista Equity Partners
+  - Thoma Bravo
+  - Insight Partners
+  - Andreessen Horowitz
+  - Sequoia Capital
+  - Lightspeed Venture Partners
+  - General Catalyst
+  - Bessemer Venture Partners
+  - Ribbit Capital
+  - QED Investors
+  - Endowus
+  # --- Banks and markets (non-IB seats)
+  - Goldman Sachs
+  - Morgan Stanley
+  - JPMorgan Chase
+  - Citi
+  - Bank of America
+  - Wells Fargo
+  - Barclays
+  - UBS
+  - Deutsche Bank
+  - BNP Paribas
+  - Mizuho
+  - MUFG
+  - SMBC
+  - Nomura
+  - RBC
+  - TD Securities
+  - Truist
+  - Raymond James
+  - Stifel
+  - Piper Sandler
+  - Cantor Fitzgerald
+  - Moelis
+  # --- Consulting / research seats that hire analysts
+  - Guidehouse
+  - Oliver Wyman
+  - Alvarez & Marsal
+  - FTI Consulting
+  - Kroll
+  - Duff & Phelps
+  - Gartner
+  - Third Bridge
+  - GLG
+  - AlphaSights
+  - Guidepoint
+  - Coleman Research
+  # --- Added Dec 17: wider net (more managers, credit, fintech, data, regional firms)
+  - Ares Capital
+  - Owl Rock Capital
+  - Goldman Sachs Asset Management
+  - Morgan Stanley Investment Management
+  - J.P. Morgan Asset Management
+  - Neuberger Berman Private Markets
+  - Pretium Partners
+  - Varde Partners
+  - Kayne Anderson
+  - Crescent Capital
+  - Audax Group
+  - Bain Capital
+  - Berkshire Partners
+  - Advent International
+  - Summit Partners
+  - TA Associates
+  - HarbourVest Partners
+  - Leonard Green
+  - Ares Real Estate
+  - Starwood Capital
+  - Blackstone Credit
+  - Clearlake Capital
+  - Oak Hill Advisors
+  - Stone Point Capital
+  - Brightwood Capital
+  - Comvest Partners
+  - Twin Brook Capital
+  - Maranon Capital
+  - Adams Street
+  - Grosvenor Capital Management
+  - Ariel Investments
+  - William Blair
+  - Northern Trust Asset Management
+  - Nuveen Private Capital
+  - Harris Associates
+  - Calamos Investments
+  - Wellington Shields
+  - Invesco Private Credit
+  - Columbia Pacific
+  - Mesirow
+  - GCM Grosvenor
+  - Madison Dearborn
+  - GTCR
+  - Wind Point Partners
+  - Earnest Partners
+  - Truist Securities
+  - Synovus
+  - Global Payments
+  - Fiserv
+  - NCR Atleos
+  - BitPay
+  - Greenlight
+  - Bakkt
+  - Intercontinental Exchange Atlanta
+  - Fidelity Atlanta
+  - Pimco Newport
+  - Oaktree
+  - Crescent Capital Group
+  - Ares Los Angeles
+  - Kayne Anderson Rudnick
+  - Capital Group Los Angeles
+  - Payden & Rygel
+  - TCW Group
+  - DoubleLine
+  - Houlihan Lokey Los Angeles
+  - Platinum Equity
+  - Leonard Green & Partners
+  - Clearlake
+  - Wedbush
+  - Robinhood Menlo Park
+  - Hamilton Lane San Francisco
+  - Dodge & Cox
+  - Charles Schwab
+  - Franklin Templeton San Mateo
+  - Parametric
+  - Matthews Asia
+  - Thoma Bravo San Francisco
+  - Hellman & Friedman
+  - Golden Gate Capital
+  - Francisco Partners
+  - Vista Credit Partners
+  - Wells Fargo Asset Management
+  - Allspring Global Investments
+  - Visa
+  - Block
+  - Square
+  - Cash App
+  - PayPal
+  - Venmo
+  - Stash
+  - Acorns
+  - Albert
+  - Dave
+  - MoneyLion
+  - Current
+  - Varo Bank
+  - Aspiration
+  - Wise
+  - Revolut
+  - Monzo
+  - N26
+  - Nubank
+  - Remitly
+  - Lithic
+  - Highnote
+  - Synctera
+  - Bond
+  - Galileo
+  - Checkout.com
+  - Adyen
+  - Rapyd
+  - dLocal
+  - Payoneer
+  - Flywire
+  - AvidXchange
+  - Tipalti
+  - Airbase
+  - Expensify
+  - Divvy
+  - Center
+  - Jeeves
+  - Rho
+  - Novo
+  - Found
+  - Lili
+  - Ramp Treasury
+  - Arc Technologies
+  - Pipe Technologies
+  - Clearco
+  - Republic
+  - Wefunder
+  - StartEngine
+  - AngelList
+  - Forge Global
+  - EquityZen
+  - Augment
+  - Hiive
+  - Nasdaq Private Market
+  - Carta Fund Administration
+  - Allocations
+  - Vauban
+  - Sydecar
+  - Agora Real Estate
+  - Dealpath
+  - Cherre
+  - Altvia
+  - Allvue
+  - eFront
+  - Burgiss
+  - Cobalt LP
+  - Mantle
+  - Visible Alpha
+  - Canalyst
+  - YipitData
+  - Earnest Analytics
+  - Thinknum
+  - M Science
+  - Quandl
+  - Eagle Alpha
+  - Similarweb
+  - Second Measure
+  - Consumer Edge
+  - Bloomberg Intelligence
+  - Refinitiv
+  - LSEG
+  - ICE Data Services
+  - Moody's Analytics
+  - S&P Global Market Intelligence
+  - Fitch Solutions
+  - DBRS
+  - Egan-Jones
+  - Morningstar Credit
+  - KBRA Analytics
+  - Intex
+  - Trepp
+  - Green Street
+  - CoStar
+  - RCLCO
+  - Kalshi Research
+  - Manifold Markets
+  - Novig
+  - ProphetX
+  - Crypto.com
+  - OKX
+  - Bitstamp
+  - Uniswap Labs
+  - Consensys
+  - Ripple
+  - Chainlink Labs
+  - Aave
+  - dYdX
+  - Jito Labs
+  - Solana Foundation
+  - Ava Labs
+  - a16z crypto
+  - Paradigm
+  - Pantera Capital
+  - Multicoin Capital
+  - Electric Capital
+  - Framework Ventures
+  - Galaxy
+  - Cumberland DRW
+  - B2C2
+  - GSR
+  - Keyrock
+  - FalconX
+  - Talos
+  - BitGo
+  - Copper
+  - Zero Hash
+  - MoonPay
+  - Bridge
+  - Alchemy Pay
+  - Tradeweb Markets
+  - Clear Street
+  - Apex Fintech Solutions
+  - Alpaca
+  - DriveWealth
+  - Atomic Invest
+  - Composer
+  - Titan Global
+  - Public.com
+  - Stash Invest
+  - M1 Finance
+  - Domain Money
+  - Facet
+  - Origin
+  - Range
+  - Farther
+  - Savvy Wealth
+  - Altruist
+  - Orion Advisor
+  - Envestnet Yodlee
+  - Morningstar Wealth
+  - Vise
+  - Atom Finance
+  - Hebbia AI
+  - Rogo AI
+  - Bluesheets
+  - Finchat
+  - Fiscal.ai
+  - Tegus Canalyst
+  - Brightwave AI
+  - Aiera
+  - Kensho
+  - Two Sigma Investments
+  - Engineers Gate
+  - Squarepoint Capital
+  - Qube Research & Technologies
+  - Tower Research Capital
+  - Headlands Technologies
+  - Five Rings
+  - Old Mission
+  - XTX Markets
+  - Belvedere Trading
+  - Wolverine Trading
+  - Group One Trading
+  - Chicago Trading Company
+  - Geneva Trading
+  - Eagle Seven
+  - Hehmeyer
+  - TransMarket Group
+  - Volant Trading
+  - Maven Securities
+  - Graham Capital
+  - Millburn
+  - Campbell & Company
+  - Brevan Howard
+  - Rokos Capital
+  - Garda Capital
+  - Capula
+  - Hudson Bay Capital
+  - Sculptor
+  - Anchorage Capital Group
+  - Centerbridge
+  - Silver Lake
+  - Hellman & Friedman LLC
+  - 3G Capital
+  - Fortress
+  - Arena Investors LP
+  - Benefit Street
+  - Golub
+  - Owl Rock Technology
+  - Kennedy Lewis
+  - Atalaya Capital
+  - Castlelake
+  - Ellington Management
+  - Angelo Gordon Credit
+  - Marathon
+  - Beach Point Capital
+  - Diameter Capital
+  - Brigade Capital
+  - Eaton Vance
+  - Lord Abbett
+  - MFS Investment Management
+  - Putnam Investments
+  - Wellington
+  - Fidelity Boston
+  - Bain Capital Credit
+  - Highland Capital
+  - Adage Capital
+  - Baupost Group
+  - Battery Ventures
+  - Advent
+  - THL Credit
+  - Thomas H. Lee Partners
+  - Leerink
+  - Cambridge Associates Boston
+  - Arrowstreet Capital
+  - Acadian Asset Management
+  - GMO
+  - Loomis
+  - PanAgora
+  - Breckinridge Capital
+  - State Street Global Advisors
+  - Liberty Mutual Investments
+  - John Hancock Investment Management
+  - Manulife Investment Management
+  - MassMutual
+  - Barings Boston
+  - New York Life Investments
+  - MetLife
+  - Prudential Financial
+  - AIG
+  - Guardian Life
+  - Northwestern Mutual
+  - TIAA Nuveen
+  - Jackson Financial
+  - Athene
+  - Apollo Athene
+  - Brighthouse Financial
+  - Equitable
+  - Lincoln Financial
+  - Principal Financial
+  - CalPERS
+  - CalSTRS
+  - Harvard Management Company
+  - Yale Investments Office
+  - MIT Investment Management Company
+  - Columbia Investment Management
+  - NYU Investment Office
+  - Rockefeller Capital Management
+  - Bessemer Trust
+  - Brown Brothers Harriman
+  - Lazard
+  - PJT Partners
+  - Perella Weinberg
+  - Centerview Partners
+  - Greenhill
+  - Ducera
+  - Lincoln International
+  - Harris Williams
+  - William Blair Chicago
+  - Robert W. Baird
+  - Raymond James Atlanta
+  - KeyBanc
+  - Citizens Financial
+  - Fifth Third
+  - PNC
+  - US Bank
+  - Capital One
+  - American Express
+  - Discover Financial
+  - Synchrony
+  - Ally Financial
+  - SVB
+  - First Citizens
+  - Jefferies Finance
+  - Macquarie
+  - Santander
+  - HSBC
+  - Societe Generale
+  - Natixis
+  - Credit Agricole
+  - ING
+  - Rabobank
+  - Standard Chartered
+  - BMO
+  - Scotiabank
+  - CIBC
+  - Brookfield Asset Management
+  - Ontario Teachers
+  - CPP Investments
+  - CDPQ
+  - PSP Investments
+  - GIC
+  - Temasek
+  - ADIA
+  - Mubadala
+  - Norges Bank Investment Management

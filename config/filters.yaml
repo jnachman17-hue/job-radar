@@ -1,0 +1,95 @@
+# Cheap keyword pre-filter. Runs before Claude so only plausible postings cost
+# anything to score. Matching is case-insensitive, on whole words.
+
+locations:
+  # A posting passes if its location text contains any of these.
+  - new york
+  - nyc
+  - manhattan
+  - brooklyn
+  - jersey city
+  - san francisco
+  - bay area
+  - sf
+  - palo alto
+  - menlo park
+  - oakland
+  - los angeles
+  - santa monica
+  - culver city
+  - boston
+  - cambridge, ma
+  - chicago
+  - atlanta
+  - remote
+
+# Postings whose location names only other places but says "United States"
+# or "US" with remote are also kept (handled in code).
+
+title_exclude:
+  # Seniority
+  - senior
+  - sr
+  - vice president
+  - vp
+  - director
+  - managing director
+  - principal
+  - head of
+  - lead
+  - staff
+  - manager
+  - chief
+  - partner
+  # Not a fit
+  - software engineer
+  - engineer
+  - developer
+  - intern
+  - internship
+  - co-op
+  - nurse
+  - teller
+  - sales development
+  - account executive
+  - recruiter
+  - attorney
+  - counsel
+  - paralegal
+
+title_include:
+  # A title must contain at least one of these to be scored.
+  - analyst
+  - associate
+  - operations
+  - ops
+  - research
+  - strategy
+  - strategist
+  - investment
+  - investments
+  - portfolio
+  - monitoring
+  - credit
+  - markets
+  - trading
+  - trader
+  - risk
+  - hedging
+  - reporting
+  - performance
+  - fund
+  - capital markets
+  - business analyst
+  - data analyst
+  - analytics
+  - ai
+  - automation
+  - fintech
+  - generalist
+  - program
+  - rotational
+  - new grad
+  - entry level
+  - "2026"
+  - "2027"
