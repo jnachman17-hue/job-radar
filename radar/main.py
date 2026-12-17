@@ -99,12 +99,15 @@ def main() -> None:
     meta = load("meta.json", {})
     candidates: list[str] = load("candidates.json", [])
 
-    # Workday rate-limits per client, so read those boards two at a time.
+    # Workday and SmartRecruiters rate-limit per client, so read those boards
+    # in small separate pools.
     wd = [b for b in boards if b["ats"] == "workday"]
-    other = [b for b in boards if b["ats"] != "workday"]
-    with ThreadPoolExecutor(48) as ex, ThreadPoolExecutor(2) as ex_wd:
+    sr = [b for b in boards if b["ats"] == "smartrecruiters"]
+    other = [b for b in boards if b["ats"] not in ("workday", "smartrecruiters")]
+    with ThreadPoolExecutor(48) as ex, ThreadPoolExecutor(2) as ex_wd, ThreadPoolExecutor(6) as ex_sr:
         f_wd = ex_wd.map(fetch_board, wd)
-        results = list(ex.map(fetch_board, other)) + list(f_wd)
+        f_sr = ex_sr.map(fetch_board, sr)
+        results = list(ex.map(fetch_board, other)) + list(f_sr) + list(f_wd)
 
     if os.environ.get("RADAR_TEST"):
         run_test(results)

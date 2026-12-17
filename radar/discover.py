@@ -176,7 +176,7 @@ def qualify(b: dict) -> dict | None:
             time.sleep(2 * (attempt + 1))
     else:
         return None  # couldn't read it this time; try again next run
-    hits = sum(1 for j in jobs if j["location"].strip() and score.location_ok(j["location"]))
+    hits = sum(1 for j in jobs if (j["location"] or "").strip() and score.location_ok(j["location"] or ""))
     return b if hits else False
 
 
