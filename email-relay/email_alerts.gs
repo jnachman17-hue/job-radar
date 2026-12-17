@@ -1,10 +1,11 @@
 /**
- * Handshake -> Telegram relay (Google Apps Script, runs in your own Google account).
+ * Handshake + LinkedIn job-alert emails -> Telegram (Google Apps Script, runs
+ * in your own Google account).
  *
- * Handshake has no API and its saved-search alerts come by email. This script
- * checks Gmail every 10 minutes for new Handshake alert emails, pulls out the
- * job links, keeps the ones whose titles fit, and sends them to Telegram.
- * It never logs into Handshake.
+ * Neither site has an API for this, but both email you saved-search alerts.
+ * This script checks Gmail every 10 minutes for new alert emails from either,
+ * pulls out the job links, keeps the ones whose titles fit, and sends them to
+ * Telegram. It only reads your own inbox; it never logs into either site.
  *
  * Setup (5 minutes):
  *  1. Go to https://script.google.com while signed in to the Gmail that gets
@@ -17,7 +18,8 @@
 var INCLUDE = /\b(analyst|associate|operations|ops|research|strategy|investment|portfolio|monitoring|credit|markets|trading|risk|hedging|reporting|fund|analytics|ai|automation|fintech|generalist|program|rotational)\b/i;
 var EXCLUDE = /\b(senior|sr|vice president|vp|director|principal|head of|lead|staff|manager|engineer|developer|intern|internship|co-op|nurse|teller|recruiter)\b/i;
 var SKIP_TEXT = /^(view|apply|see all|see more|unsubscribe|settings|manage|handshake|download|learn more|privacy|help|edit)/i;
-var LABEL = 'handshake-relayed';
+var LABEL = 'job-alerts-relayed';
+var QUERY = '(from:joinhandshake.com OR from:jobalerts-noreply@linkedin.com OR from:jobs-noreply@linkedin.com) newer_than:2d';
 
 function setup() {
   ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });
@@ -28,7 +30,7 @@ function setup() {
 
 function relay() {
   var label = GmailApp.getUserLabelByName(LABEL) || GmailApp.createLabel(LABEL);
-  var threads = GmailApp.search('from:joinhandshake.com newer_than:2d -label:' + LABEL, 0, 20);
+  var threads = GmailApp.search(QUERY + ' -label:' + LABEL, 0, 30);
   var props = PropertiesService.getScriptProperties();
   var sent = JSON.parse(props.getProperty('sent') || '{}');
 
@@ -46,7 +48,8 @@ function relay() {
         jobs.push('• <a href="' + m[1] + '">' + escapeHtml(text) + '</a>');
       }
       if (jobs.length) {
-        send('🎓 <b>Handshake</b>: ' + escapeHtml(msg.getSubject()) + '\n' + jobs.slice(0, 20).join('\n'));
+        var src = /linkedin/i.test(msg.getFrom()) ? '💼 <b>LinkedIn</b>' : '🎓 <b>Handshake</b>';
+        send(src + ': ' + escapeHtml(msg.getSubject()) + '\n' + jobs.slice(0, 20).join('\n'));
       }
     });
     thread.addLabel(label);

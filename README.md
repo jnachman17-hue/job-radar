@@ -10,8 +10,8 @@ prediction-market job is posted. No logins to any job site are used.
 | Company job boards on **Greenhouse, Lever, Ashby, SmartRecruiters** | The public JSON feed each company's careers page itself uses | Every scan | Every open job at each company found (see [COVERAGE.md](COVERAGE.md)) |
 | Company job boards on **Workday** | Same, Workday's public careers API | Every scan | Only the few Workday sites that don't block cloud servers (CDPQ etc.) |
 | **Adzuna** (paid API, £8/mo) | Keyword search, 3 searches x 6 cities, last 2 days, newest first | Every 3 hours | Postings aggregated from many job boards; also the main way new companies get found |
-| **Handshake** | Your daily Handshake alert emails, relayed by a Google Apps Script in your Gmail (`handshake/`) | Every 10 min (but Handshake only emails daily) | Whatever your saved Handshake searches match |
-| **LinkedIn** | Not scanned. LinkedIn's terms ban scraping; use its own job alerts | n/a | n/a |
+| **Handshake** | Your daily Handshake alert emails, relayed by a Google Apps Script in your Gmail (`email-relay/`) | Every 10 min (but Handshake only emails daily) | Whatever your saved Handshake searches match |
+| **LinkedIn** | Not scraped (its terms ban that). Your LinkedIn job-alert emails are relayed by the same Gmail script | Every 10 min after the email lands | Whatever your saved LinkedIn searches match |
 
 Adzuna searches (each run in New York, San Francisco, Los Angeles, Boston,
 Chicago, Atlanta, 40-mile radius):
