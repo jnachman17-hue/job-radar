@@ -40,9 +40,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
-          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
-          CREDIT_BALANCE_USD: ${{ vars.CREDIT_BALANCE_USD }}
-          CREDIT_BALANCE_DATE: ${{ vars.CREDIT_BALANCE_DATE }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || secrets.CLAUDE_MODEL }}
+          CREDIT_BALANCE_USD: ${{ vars.CREDIT_BALANCE_USD || secrets.CREDIT_BALANCE_USD }}
+          CREDIT_BALANCE_DATE: ${{ vars.CREDIT_BALANCE_DATE || secrets.CREDIT_BALANCE_DATE }}
           PROFILE: ${{ secrets.PROFILE }}
           RADAR_TEST: ${{ inputs.test && '1' || '' }}
         run: python -m radar.main

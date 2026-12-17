@@ -165,7 +165,7 @@ def main() -> None:
         new_jobs.append(j)
 
     passing = [sources.enrich(j) for j in new_jobs if score.prefilter(j)][:MAX_SCORED_PER_RUN]
-    print(f"boards={len(boards)} postings={total} new={len(new_jobs)} prefilter_pass={len(passing)}")
+    print(f"boards={len(boards)} postings={total} new={len(new_jobs)} prefilter_pass={len(passing)} model={os.environ.get('CLAUDE_MODEL') or 'claude-opus-5-5 (default)'}")
 
     scores = score.score(passing) if os.environ.get("ANTHROPIC_API_KEY") else {}
     for j in passing:
