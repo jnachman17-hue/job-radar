@@ -163,12 +163,21 @@ def qualify(b: dict) -> dict | None:
     target cities (or US remote). Most of the directory is other countries or
     other places, and this keeps every scan fast."""
     from . import score
-    try:
-        jobs = sources.FETCHERS[b["ats"]](b["slug"], b["name"])
-    except Exception:  # noqa: BLE001
-        return None
+    import time
+    for attempt in range(3):
+        try:
+            jobs = sources.FETCHERS[b["ats"]](b["slug"], b["name"])
+            break
+        except requests.HTTPError as e:
+            if e.response is not None and e.response.status_code == 404:
+                return False  # board gone
+            time.sleep(2 * (attempt + 1))
+        except Exception:  # noqa: BLE001
+            time.sleep(2 * (attempt + 1))
+    else:
+        return None  # couldn't read it this time; try again next run
     hits = sum(1 for j in jobs if j["location"].strip() and score.location_ok(j["location"]))
-    return b if hits else None
+    return b if hits else False
 
 
 def import_directory(have: set, tried_dir: set) -> list[dict]:
@@ -189,12 +198,17 @@ def import_directory(have: set, tried_dir: set) -> list[dict]:
         todo.append({"ats": r["ats"], "slug": r["slug"], "name": r["company_name"] or r["slug"]})
     todo = todo[:IMPORT_PER_RUN]
     found = []
-    with ThreadPoolExecutor(32) as ex:
+    errors = 0
+    with ThreadPoolExecutor(16) as ex:
         for b, ok in zip(todo, ex.map(qualify, todo)):
+            if ok is None:
+                errors += 1
+                continue
             tried_dir.add(f"{b['ats']}:{b['slug']}")
             if ok:
                 found.append(b)
-    print(f"directory: checked {len(todo)} boards, {len(found)} have jobs in target cities")
+    print(f"directory: checked {len(todo)} boards, {len(found)} have jobs in target cities, "
+          f"{errors} unreadable (retried next run)")
     return found
 
 
@@ -241,10 +255,10 @@ def main() -> None:
             print(f"? could not read Workday site for {name}: {url}")
 
     # Bulk import from the open directory.
-    tried_dir = set(load("tried_directory.json", []))
+    tried_dir = set(load("tried_directory_v2.json", []))
     for b in import_directory(have, tried_dir):
         add(b)
-    save("tried_directory.json", sorted(tried_dir))
+    save("tried_directory_v2.json", sorted(tried_dir))
 
     # Names to search for (Adzuna-surfaced names that look like clinics,
     # staffing agencies etc. are skipped).

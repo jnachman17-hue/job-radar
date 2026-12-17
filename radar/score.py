@@ -28,7 +28,9 @@ US_REMOTE_RX = re.compile(r"\b(united states|usa|u\.s\.|us)\b.*remote|remote.*\b
 def location_ok(loc: str) -> bool:
     if not loc.strip():
         return True  # unknown location: let Claude judge from the description
-    return bool(LOC_RX.search(loc) or US_REMOTE_RX.search(loc))
+    if LOC_RX.search(loc) or US_REMOTE_RX.search(loc):
+        return True
+    return loc.strip().lower().strip("()- ") in ("remote", "remote remote", "anywhere", "remote, remote")
 
 
 def prefilter(job: dict) -> bool:

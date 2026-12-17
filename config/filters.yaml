@@ -21,10 +21,9 @@ locations:
   - cambridge, ma
   - chicago
   - atlanta
-  - remote
 
-# Postings whose location names only other places but says "United States"
-# or "US" with remote are also kept (handled in code).
+# "Remote" counts only when it is US remote or says nothing else
+# (e.g. "Remote", "Remote - US"); "Remote - Europe" does not (handled in code).
 
 title_exclude:
   # Seniority
