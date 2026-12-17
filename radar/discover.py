@@ -21,7 +21,7 @@ import yaml
 from . import sources
 
 ROOT = Path(__file__).resolve().parent.parent
-STATE = ROOT / "state"
+from .state import load, save, snapshot
 PER_RUN = 400
 UA = sources.UA
 SUFFIXES = r"\b(inc|llc|lp|l\.p|ltd|corp|corporation|co|company|group|holdings|the|management|partners|capital|advisors|asset management|investments|financial|technologies|technology|labs)\b"
@@ -149,15 +149,69 @@ def from_workday_url(url: str, name: str) -> dict | None:
     return None
 
 
+# --------------------------------------------------- bulk directory import
+# Open directory of ~31,000 company job boards found via Common Crawl and
+# verified against each platform's API. CC BY 4.0, "StoreSignal ATS job boards
+# directory", https://github.com/storesignalhq/ats-job-boards
+DIRECTORY_URL = "https://raw.githubusercontent.com/storesignalhq/ats-job-boards/main/boards.csv"
+SUPPORTED = ("greenhouse", "ashby", "lever", "smartrecruiters")
+IMPORT_PER_RUN = 12000
+
+
+def qualify(b: dict) -> dict | None:
+    """Keep a board only if it currently has at least one job in one of the
+    target cities (or US remote). Most of the directory is other countries or
+    other places, and this keeps every scan fast."""
+    from . import score
+    try:
+        jobs = sources.FETCHERS[b["ats"]](b["slug"], b["name"])
+    except Exception:  # noqa: BLE001
+        return None
+    hits = sum(1 for j in jobs if j["location"].strip() and score.location_ok(j["location"]))
+    return b if hits else None
+
+
+def import_directory(have: set, tried_dir: set) -> list[dict]:
+    import csv
+    import io
+    try:
+        text = requests.get(DIRECTORY_URL, headers=UA, timeout=60).text
+    except requests.RequestException as e:
+        print(f"directory download failed: {e}")
+        return []
+    todo = []
+    for r in csv.DictReader(io.StringIO(text)):
+        if r["ats"] not in SUPPORTED or (r["ats"], r["slug"]) in have:
+            continue
+        key = f"{r['ats']}:{r['slug']}"
+        if key in tried_dir:
+            continue
+        todo.append({"ats": r["ats"], "slug": r["slug"], "name": r["company_name"] or r["slug"]})
+    todo = todo[:IMPORT_PER_RUN]
+    found = []
+    with ThreadPoolExecutor(32) as ex:
+        for b, ok in zip(todo, ex.map(qualify, todo)):
+            tried_dir.add(f"{b['ats']}:{b['slug']}")
+            if ok:
+                found.append(b)
+    print(f"directory: checked {len(todo)} boards, {len(found)} have jobs in target cities")
+    return found
+
+
+JUNK = re.compile(r"\b(aba|behavior|behavioral|therapy|therapeutic|health|healthcare|clinic|hospital|"
+                  r"care|medical|nursing|staffing|recruit\w*|talent|systems inc|solutions inc|"
+                  r"school|university|college|church|restaurant|foods?)\b", re.I)
+
+
 def probe(name: str) -> dict | None:
     return probe_simple(name) or probe_workday(name)
 
 
 def main() -> None:
     seed = yaml.safe_load((ROOT / "config/seed_companies.yaml").read_text())
-    boards = json.loads((STATE / "boards.json").read_text()) if (STATE / "boards.json").exists() else []
-    tried = json.loads((STATE / "tried.json").read_text()) if (STATE / "tried.json").exists() else []
-    candidates = json.loads((STATE / "candidates.json").read_text()) if (STATE / "candidates.json").exists() else []
+    boards = load("boards.json", [])
+    tried = load("tried.json", [])
+    candidates = load("candidates.json", [])
     have = {(b["ats"], b.get("slug") or b.get("tenant")) for b in boards}
     have_names = {b["name"].lower() for b in boards}
 
@@ -186,8 +240,16 @@ def main() -> None:
         else:
             print(f"? could not read Workday site for {name}: {url}")
 
-    # Names to search for.
-    names = [n for n in (seed.get("companies") or []) + candidates
+    # Bulk import from the open directory.
+    tried_dir = set(load("tried_directory.json", []))
+    for b in import_directory(have, tried_dir):
+        add(b)
+    save("tried_directory.json", sorted(tried_dir))
+
+    # Names to search for (Adzuna-surfaced names that look like clinics,
+    # staffing agencies etc. are skipped).
+    cands = [c for c in candidates if not JUNK.search(c)]
+    names = [n for n in (seed.get("companies") or []) + cands
              if n.lower() not in have_names and n not in tried][:PER_RUN]
     with ThreadPoolExecutor(12) as ex:
         for n, b in zip(names, ex.map(probe, names)):
@@ -197,8 +259,9 @@ def main() -> None:
 
     # Drop boards that have failed for ~a day of runs straight.
     boards = [b for b in boards if b.get("fails", 0) < 96]
-    (STATE / "boards.json").write_text(json.dumps(boards, indent=1, sort_keys=True))
-    (STATE / "tried.json").write_text(json.dumps(tried, indent=1))
+    save("boards.json", boards)
+    save("tried.json", tried)
+    snapshot("boards.json")
     write_coverage(boards, seed, tried, candidates)
     print(f"boards now {len(boards)}; searched {len(names)} names this run")
 

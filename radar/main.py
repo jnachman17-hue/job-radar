@@ -13,24 +13,15 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from . import notify, score, sources
+from .state import load, save
 
 ROOT = Path(__file__).resolve().parent.parent
-STATE = ROOT / "state"
 ALERT_MIN = int(os.environ.get("ALERT_MIN_SCORE", "7"))
 DIGEST_MIN = int(os.environ.get("DIGEST_MIN_SCORE", "5"))
 DIGEST_HOUR_NY = int(os.environ.get("DIGEST_HOUR_NY", "9"))
 ADZUNA_EVERY_HOURS = int(os.environ.get("ADZUNA_EVERY_HOURS", "3"))
 MAX_AGE_DAYS = 7          # ignore "new to us" postings that are older than this
 MAX_SCORED_PER_RUN = 200  # cost guard
-
-
-def load(name, default):
-    p = STATE / name
-    return json.loads(p.read_text()) if p.exists() else default
-
-
-def save(name, obj):
-    (STATE / name).write_text(json.dumps(obj, indent=1, sort_keys=True))
 
 
 def board_key(b: dict) -> str:
@@ -111,7 +102,7 @@ def main() -> None:
     # Workday rate-limits per client, so read those boards two at a time.
     wd = [b for b in boards if b["ats"] == "workday"]
     other = [b for b in boards if b["ats"] != "workday"]
-    with ThreadPoolExecutor(24) as ex, ThreadPoolExecutor(2) as ex_wd:
+    with ThreadPoolExecutor(48) as ex, ThreadPoolExecutor(2) as ex_wd:
         f_wd = ex_wd.map(fetch_board, wd)
         results = list(ex.map(fetch_board, other)) + list(f_wd)
 

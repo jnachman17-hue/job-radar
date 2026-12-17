@@ -35,8 +35,9 @@ def _get(url, **kw):
 
 # ---------------------------------------------------------------- Greenhouse
 def greenhouse(slug: str, name: str) -> list[dict]:
-    data = _get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs",
-                params={"content": "true"})
+    # Without content: much lighter. Descriptions are fetched later, only for
+    # postings that pass the keyword filter (see enrich).
+    data = _get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
     return [{
         "id": f"gh:{slug}:{j['id']}",
         "company": name,
@@ -246,7 +247,11 @@ def enrich(job: dict) -> dict:
     if job.get("description"):
         return job
     try:
-        if job["source"] == "smartrecruiters":
+        if job["source"] == "greenhouse":
+            _, slug, jid = job["id"].split(":", 2)
+            d = _get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs/{jid}")
+            job["description"] = _text(d.get("content"), 4000)
+        elif job["source"] == "smartrecruiters":
             _, slug, pid = job["id"].split(":", 2)
             d = _get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings/{pid}")
             secs = (d.get("jobAd") or {}).get("sections") or {}

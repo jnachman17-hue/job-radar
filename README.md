@@ -20,11 +20,16 @@ Chicago, Atlanta, 40-mile radius):
 3. "entry level" + any of finance, investment, analyst, associate
 
 ## How the company list was built
+0. **Bulk directory:** the open [StoreSignal ATS job boards directory](https://github.com/storesignalhq/ats-job-boards)
+   (CC BY 4.0) lists ~31,000 company job boards found via Common Crawl. The
+   ~10,800 on Greenhouse, Ashby, Lever and SmartRecruiters are each checked
+   once; any board with at least one job in your cities (or US remote) is kept.
 1. `config/seed_companies.yaml`: ~640 firms I listed by hand as a starting
    point: prediction markets and trading firms,
    fintechs, asset managers, private credit/PE, hedge funds, ratings and data
    firms, banks (non-IB seats), expert networks, and regional firms in your cities.
-2. Every company that appears in an Adzuna result is added to the list too.
+2. Every company that appears in an Adzuna result is added to the list too
+   (names that look like clinics, staffing agencies, schools etc. are skipped).
 3. The **discover** job (twice a day) guesses each name's job-board address
    on each platform and keeps the ones that answer. Greenhouse boards are
    checked against the company name they publish; elsewhere only exact-name
@@ -55,6 +60,7 @@ today/this month, estimated credits left, Adzuna calls used.
 - scan: every 10 min, 6 AM-10:52 PM ET (`.github/workflows/scan.yml`)
 - discover: 10:17 AM and 10:17 PM ET
 - The first time a board is read, its existing postings are recorded silently.
+- Run-to-run state (seen jobs) is kept in the Actions cache, not in git.
 
 ## Settings (repo Settings > Secrets and variables > Actions)
 Secrets: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `ANTHROPIC_API_KEY`,
