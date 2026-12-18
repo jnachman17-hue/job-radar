@@ -36,7 +36,10 @@ def fetch_board(b: dict) -> tuple[dict, list[dict] | None]:
             jobs = sources.FETCHERS[b["ats"]](b["slug"], b["name"])
         return b, jobs
     except Exception as e:  # noqa: BLE001
-        print(f"fetch failed {board_key(b)}: {str(e)[:150]}")
+        if "429" in str(e):
+            b["_rate_limited"] = True  # not the board's fault; don't count it
+        else:
+            print(f"fetch failed {board_key(b)}: {str(e)[:150]}")
         return b, None
 
 
@@ -99,15 +102,21 @@ def main() -> None:
     meta = load("meta.json", {})
     candidates: list[str] = load("candidates.json", [])
 
-    # Workday and SmartRecruiters rate-limit per client, so read those boards
-    # in small separate pools.
+    # Workday, SmartRecruiters and Greenhouse rate-limit per client, so read
+    # those boards in smaller separate pools (Greenhouse 429'd ~80% of boards
+    # at 48 threads once the list grew to ~2,800 boards).
     wd = [b for b in boards if b["ats"] == "workday"]
     sr = [b for b in boards if b["ats"] == "smartrecruiters"]
-    other = [b for b in boards if b["ats"] not in ("workday", "smartrecruiters")]
-    with ThreadPoolExecutor(48) as ex, ThreadPoolExecutor(2) as ex_wd, ThreadPoolExecutor(6) as ex_sr:
+    gh = [b for b in boards if b["ats"] == "greenhouse"]
+    other = [b for b in boards if b["ats"] not in ("workday", "smartrecruiters", "greenhouse")]
+    with ThreadPoolExecutor(32) as ex, ThreadPoolExecutor(2) as ex_wd, \
+            ThreadPoolExecutor(6) as ex_sr, ThreadPoolExecutor(10) as ex_gh:
         f_wd = ex_wd.map(fetch_board, wd)
         f_sr = ex_sr.map(fetch_board, sr)
-        results = list(ex.map(fetch_board, other)) + list(f_sr) + list(f_wd)
+        f_gh = ex_gh.map(fetch_board, gh)
+        results = list(ex.map(fetch_board, other)) + list(f_gh) + list(f_sr) + list(f_wd)
+    failed = sum(1 for _, j in results if j is None)
+    print(f"fetch failures: {failed} of {len(results)} boards")
 
     if os.environ.get("RADAR_TEST"):
         run_test(results)
@@ -116,7 +125,8 @@ def main() -> None:
     total = 0
     for b, jobs in results:
         if jobs is None:
-            b["fails"] = b.get("fails", 0) + 1
+            if not b.pop("_rate_limited", False):
+                b["fails"] = b.get("fails", 0) + 1
             continue
         b["fails"] = 0
         total += len(jobs)

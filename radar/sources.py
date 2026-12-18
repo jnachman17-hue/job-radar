@@ -11,6 +11,7 @@ from __future__ import annotations
 import html
 import os
 import re
+import time
 from concurrent.futures import ThreadPoolExecutor
 
 import requests
@@ -27,8 +28,17 @@ def _text(s: str | None, limit: int = 4000) -> str:
     return re.sub(r"\s+", " ", s).strip()[:limit]
 
 
-def _get(url, **kw):
-    r = requests.get(url, headers=UA, timeout=TIMEOUT, **kw)
+def _get(url, tries=4, **kw):
+    """GET JSON. On 429 (rate limit) wait and retry instead of failing."""
+    for i in range(tries):
+        r = requests.get(url, headers=UA, timeout=TIMEOUT, **kw)
+        if r.status_code != 429 or i == tries - 1:
+            break
+        try:
+            wait = float(r.headers.get("Retry-After", ""))
+        except ValueError:
+            wait = 2 ** (i + 1)
+        time.sleep(min(wait, 20))
     r.raise_for_status()
     return r.json()
 
