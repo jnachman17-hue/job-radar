@@ -52,3 +52,5 @@ jobs:
         with:
           path: state-cache
           key: state-${{ github.run_id }}
+
+          # schedule refresh
