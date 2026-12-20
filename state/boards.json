@@ -28069,7 +28069,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 13,
+  "fails": 46,
   "name": "Defense Unicorns",
   "slug": "defenseunicorns"
  },
@@ -34909,7 +34909,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 13,
+  "fails": 46,
   "name": "Interwell Health",
   "slug": "interwellhealth"
  },
@@ -43323,16 +43323,19 @@
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Bazaarvoice",
   "slug": "bazaarvoice"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Duetti",
   "slug": "duetti"
  },
  {
   "ats": "workday",
+  "fails": 0,
   "host": "travelers.wd5.myworkdayjobs.com",
   "name": "Travelers",
   "site": "External",
@@ -43340,44 +43343,139 @@
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Odin Dynamics",
   "slug": "odin-dynamics"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Hudson Pacific Properties",
   "slug": "hudson-pacific-properties"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Illumination",
   "slug": "illumination"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "ButcherBox",
   "slug": "butcherbox"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Inizio Engage",
   "slug": "inizioengage"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Gojob",
   "slug": "gojob"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Alls Well",
   "slug": "allswell"
  },
  {
   "ats": "workday",
+  "fails": 0,
   "host": "7eleven.wd3.myworkdayjobs.com",
   "name": "7-Eleven",
   "site": "7eleven",
   "tenant": "7eleven"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Advantage Solutions",
+  "slug": "advantagesolutions"
+ },
+ {
+  "ats": "lever",
+  "name": "Jam City",
+  "slug": "jamcity"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "BlueScope",
+  "slug": "bluescope"
+ },
+ {
+  "ats": "workday",
+  "host": "shi.wd12.myworkdayjobs.com",
+  "name": "SHI",
+  "site": "ShiCareers",
+  "tenant": "shi"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Optimizely",
+  "slug": "optimizely"
+ },
+ {
+  "ats": "lever",
+  "name": "Auxia",
+  "slug": "auxia"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Mill",
+  "slug": "mill"
+ },
+ {
+  "ats": "lever",
+  "name": "Eliyan",
+  "slug": "eliyan"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "GiveCampus",
+  "slug": "givecampus"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Leonardo DRS",
+  "slug": "leonardodrs"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "ProSkill",
+  "slug": "proskill"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "ConcertAI",
+  "slug": "concertai"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "New England Donor Services",
+  "slug": "newenglanddonorservices"
+ },
+ {
+  "ats": "lever",
+  "name": "Protolabs",
+  "slug": "protolabs"
+ },
+ {
+  "ats": "lever",
+  "name": "Blue Mantis",
+  "slug": "blue-mantis"
+ },
+ {
+  "ats": "lever",
+  "name": "Coderio",
+  "slug": "coderio"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Kelso Industries",
+  "slug": "kelsoindustries"
  }
 ]
