@@ -12337,12 +12337,6 @@
  },
  {
   "ats": "ashby",
-  "fails": 37,
-  "name": "corvus-robotics",
-  "slug": "corvus-robotics"
- },
- {
-  "ats": "ashby",
   "fails": 0,
   "name": "coursecareers",
   "slug": "coursecareers"
@@ -15289,12 +15283,6 @@
  },
  {
   "ats": "ashby",
-  "fails": 37,
-  "name": "dittoai",
-  "slug": "dittoai"
- },
- {
-  "ats": "ashby",
   "fails": 0,
   "name": "double",
   "slug": "double"
@@ -17668,12 +17656,6 @@
   "fails": 0,
   "name": "bonfireanalytics",
   "slug": "bonfireanalytics"
- },
- {
-  "ats": "ashby",
-  "fails": 37,
-  "name": "bridger",
-  "slug": "bridger"
  },
  {
   "ats": "ashby",
@@ -28087,7 +28069,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 13,
   "name": "Defense Unicorns",
   "slug": "defenseunicorns"
  },
@@ -34927,7 +34909,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 13,
   "name": "Interwell Health",
   "slug": "interwellhealth"
  },
@@ -41023,7 +41005,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "roshalimaging",
   "slug": "roshalimaging"
  },
@@ -43195,41 +43177,49 @@
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Unilever",
   "slug": "unilever"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Coupang",
   "slug": "coupang"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Provectus",
   "slug": "provectus"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "iHeartMedia",
   "slug": "iheartmedia"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Samsung Research America",
   "slug": "samsungresearchamerica"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Live Nation Entertainment",
   "slug": "livenationentertainment"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Veo",
   "slug": "veo"
  },
  {
   "ats": "workday",
+  "fails": 0,
   "host": "independencepetgroup.wd12.myworkdayjobs.com",
   "name": "Independence Pet Group",
   "site": "Careers",
@@ -43237,82 +43227,157 @@
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Remedy",
   "slug": "remedy"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Energy Innovation",
   "slug": "energyinnovation"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Overwatch",
   "slug": "overwatch"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "AgileEngine",
   "slug": "agileengine"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Office Ally",
   "slug": "officeally"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Super Soccer Stars",
   "slug": "supersoccerstars"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Findigs",
   "slug": "findigs"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Restaurant365",
   "slug": "restaurant365"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Service Champions",
   "slug": "servicechampions"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Space Kinetic",
   "slug": "spacekinetic"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Express Flooring",
   "slug": "expressflooring"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "VantageSpecialtyChemicals",
   "slug": "vantagespecialtychemicals"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "DSI",
   "slug": "dsi"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Portage Point Partners",
   "slug": "portagepointpartners"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Metergy Solutions",
   "slug": "metergysolutions"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "RD Partners",
   "slug": "rdpartners"
+ },
+ {
+  "ats": "lever",
+  "name": "Bazaarvoice",
+  "slug": "bazaarvoice"
+ },
+ {
+  "ats": "lever",
+  "name": "Duetti",
+  "slug": "duetti"
+ },
+ {
+  "ats": "workday",
+  "host": "travelers.wd5.myworkdayjobs.com",
+  "name": "Travelers",
+  "site": "External",
+  "tenant": "travelers"
+ },
+ {
+  "ats": "lever",
+  "name": "Odin Dynamics",
+  "slug": "odin-dynamics"
+ },
+ {
+  "ats": "ashby",
+  "name": "Hudson Pacific Properties",
+  "slug": "hudson-pacific-properties"
+ },
+ {
+  "ats": "lever",
+  "name": "Illumination",
+  "slug": "illumination"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "ButcherBox",
+  "slug": "butcherbox"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Inizio Engage",
+  "slug": "inizioengage"
+ },
+ {
+  "ats": "lever",
+  "name": "Gojob",
+  "slug": "gojob"
+ },
+ {
+  "ats": "ashby",
+  "name": "Alls Well",
+  "slug": "allswell"
+ },
+ {
+  "ats": "workday",
+  "host": "7eleven.wd3.myworkdayjobs.com",
+  "name": "7-Eleven",
+  "site": "7eleven",
+  "tenant": "7eleven"
  }
 ]
