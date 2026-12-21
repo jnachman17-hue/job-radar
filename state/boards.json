@@ -28069,12 +28069,6 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 46,
-  "name": "Defense Unicorns",
-  "slug": "defenseunicorns"
- },
- {
-  "ats": "greenhouse",
   "fails": 0,
   "name": "Hourglass Cosmetics",
   "slug": "hourglasscosmetics"
@@ -34906,12 +34900,6 @@
   "fails": 0,
   "name": "Infinni Innovations S.A.",
   "slug": "infinniinnovationssa"
- },
- {
-  "ats": "greenhouse",
-  "fails": 46,
-  "name": "Interwell Health",
-  "slug": "interwellhealth"
  },
  {
   "ats": "greenhouse",
@@ -43393,21 +43381,25 @@
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Advantage Solutions",
   "slug": "advantagesolutions"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Jam City",
   "slug": "jamcity"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "BlueScope",
   "slug": "bluescope"
  },
  {
   "ats": "workday",
+  "fails": 0,
   "host": "shi.wd12.myworkdayjobs.com",
   "name": "SHI",
   "site": "ShiCareers",
@@ -43415,67 +43407,110 @@
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Optimizely",
   "slug": "optimizely"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Auxia",
   "slug": "auxia"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Mill",
   "slug": "mill"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Eliyan",
   "slug": "eliyan"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "GiveCampus",
   "slug": "givecampus"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Leonardo DRS",
   "slug": "leonardodrs"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "ProSkill",
   "slug": "proskill"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "ConcertAI",
   "slug": "concertai"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "New England Donor Services",
   "slug": "newenglanddonorservices"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Protolabs",
   "slug": "protolabs"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Blue Mantis",
   "slug": "blue-mantis"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Coderio",
   "slug": "coderio"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Kelso Industries",
   "slug": "kelsoindustries"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Perkins Management Services Company",
+  "slug": "perkinsmanagementservicescompany"
+ },
+ {
+  "ats": "lever",
+  "name": "OSARO",
+  "slug": "osaro"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Fletcher Jones Toyota of Carson",
+  "slug": "fletcherjonestoyotaofcarson"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Absolics Inc",
+  "slug": "absolicsinc"
+ },
+ {
+  "ats": "ashby",
+  "name": "Parambil",
+  "slug": "parambil"
+ },
+ {
+  "ats": "ashby",
+  "name": "Monogram",
+  "slug": "monogram"
  }
 ]
