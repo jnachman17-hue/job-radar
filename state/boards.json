@@ -26137,7 +26137,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "pigment",
   "slug": "pigment"
  },
@@ -26191,7 +26191,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "lunaphysicaltherapy",
   "slug": "lunaphysicaltherapy"
  },
@@ -26245,7 +26245,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "penumbrainc",
   "slug": "penumbrainc"
  },
@@ -43485,32 +43485,113 @@
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Perkins Management Services Company",
   "slug": "perkinsmanagementservicescompany"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "OSARO",
   "slug": "osaro"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Fletcher Jones Toyota of Carson",
   "slug": "fletcherjonestoyotaofcarson"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Absolics Inc",
   "slug": "absolicsinc"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Parambil",
   "slug": "parambil"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Monogram",
   "slug": "monogram"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Robert Bosch",
+  "slug": "robertbosch"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Beam Suntory",
+  "slug": "beamsuntory"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Gentle Dental",
+  "slug": "gentledental"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Microsoft Corporation",
+  "slug": "microsoftcorporation"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Caterpillar, Inc.",
+  "slug": "caterpillarinc"
+ },
+ {
+  "ats": "ashby",
+  "name": "Brunswick",
+  "slug": "brunswick"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "The Waverly Group",
+  "slug": "waverly"
+ },
+ {
+  "ats": "ashby",
+  "name": "Etched",
+  "slug": "etched"
+ },
+ {
+  "ats": "ashby",
+  "name": "Pure",
+  "slug": "pure"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Epirus",
+  "slug": "epirus"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Kurz Solutions",
+  "slug": "kurzsolutions"
+ },
+ {
+  "ats": "lever",
+  "name": "Mantis Innovation",
+  "slug": "mantisinnovation"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Fulcrum Global Technologies",
+  "slug": "fulcrumglobaltechnologies"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Swanktek Inc",
+  "slug": "swanktekinc"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Aramark",
+  "slug": "aramark"
  }
 ]
