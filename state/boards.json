@@ -19771,7 +19771,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 6,
+  "fails": 48,
   "name": "soterinsure",
   "slug": "soterinsure"
  },
@@ -20233,7 +20233,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 6,
+  "fails": 48,
   "name": "cargado",
   "slug": "cargado"
  },
@@ -26065,13 +26065,13 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "lyrahealth",
   "slug": "lyrahealth"
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "weloglobal",
   "slug": "weloglobal"
  },
@@ -26113,7 +26113,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "Aprio",
   "slug": "Aprio"
  },
@@ -26125,7 +26125,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "murgadoautomotive",
   "slug": "murgadoautomotive"
  },
@@ -26227,7 +26227,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "eqbank",
   "slug": "eqbank"
  },
@@ -26293,7 +26293,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "unlimit",
   "slug": "unlimit"
  },
@@ -26317,7 +26317,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "alice-bob",
   "slug": "alice-bob"
  },
@@ -26365,7 +26365,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "pivotal",
   "slug": "pivotal"
  },
@@ -32779,7 +32779,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 13,
+  "fails": 55,
   "name": "Betting Hero",
   "slug": "bettinghero"
  },
@@ -37759,7 +37759,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 13,
+  "fails": 55,
   "name": "Airia",
   "slug": "airia"
  },
@@ -39757,7 +39757,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 12,
+  "fails": 52,
   "name": "GetWhys",
   "slug": "getwhys"
  },
@@ -42799,7 +42799,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "Reply",
   "slug": "reply"
  },
@@ -43611,51 +43611,61 @@
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "New York Psychotherapy and Counseling Center",
   "slug": "newyorkpsychotherapyandcounselingcenter"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Enexus Global",
   "slug": "enexusglobal"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Kinter",
   "slug": "kinter"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "The Bachrach Group",
   "slug": "thebachrachgroup"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Velo3D",
   "slug": "velo3d"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Tutor Intelligence",
   "slug": "tutor-intelligence"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Opus Regulatory",
   "slug": "opusregulatory"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "APCON",
   "slug": "apcon"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "AST Defeasance",
   "slug": "astdefeasance"
  },
  {
   "ats": "workday",
+  "fails": 0,
   "host": "tutorperini.wd12.myworkdayjobs.com",
   "name": "Tutor Perini",
   "site": "External",
@@ -43663,12 +43673,54 @@
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Hypercore",
   "slug": "hypercore"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "American Traveler",
   "slug": "americantraveler"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Encore",
+  "slug": "encore"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Datarails",
+  "slug": "datarails"
+ },
+ {
+  "ats": "lever",
+  "name": "APCO Holdings",
+  "slug": "apcoholdings"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Peak Technologies",
+  "slug": "peaktechnologies"
+ },
+ {
+  "ats": "lever",
+  "name": "Afero",
+  "slug": "afero"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Capital Investment Advisors",
+  "slug": "investment"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Agile Global Solutions, Inc",
+  "slug": "agileglobalsolutionsinc"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Connexions Data Inc",
+  "slug": "connexionsdatainc"
  }
 ]
