@@ -19771,12 +19771,6 @@
  },
  {
   "ats": "ashby",
-  "fails": 48,
-  "name": "soterinsure",
-  "slug": "soterinsure"
- },
- {
-  "ats": "ashby",
   "fails": 0,
   "name": "sound.xyz",
   "slug": "sound.xyz"
@@ -20230,12 +20224,6 @@
   "fails": 0,
   "name": "careerstrengo",
   "slug": "careerstrengo"
- },
- {
-  "ats": "ashby",
-  "fails": 48,
-  "name": "cargado",
-  "slug": "cargado"
  },
  {
   "ats": "ashby",
@@ -20791,7 +20779,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 0,
+  "fails": 5,
   "name": "Refer",
   "slug": "Refer"
  },
@@ -26065,13 +26053,13 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "lyrahealth",
   "slug": "lyrahealth"
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "weloglobal",
   "slug": "weloglobal"
  },
@@ -26125,7 +26113,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "murgadoautomotive",
   "slug": "murgadoautomotive"
  },
@@ -26227,7 +26215,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "eqbank",
   "slug": "eqbank"
  },
@@ -26293,7 +26281,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "unlimit",
   "slug": "unlimit"
  },
@@ -26317,7 +26305,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "alice-bob",
   "slug": "alice-bob"
  },
@@ -31177,7 +31165,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 63,
   "name": "Unlimited Technology",
   "slug": "unlimitedtechnology"
  },
@@ -32776,12 +32764,6 @@
   "fails": 0,
   "name": "BerlinRosen",
   "slug": "berlinrosen"
- },
- {
-  "ats": "greenhouse",
-  "fails": 55,
-  "name": "Betting Hero",
-  "slug": "bettinghero"
  },
  {
   "ats": "greenhouse",
@@ -37759,12 +37741,6 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 55,
-  "name": "Airia",
-  "slug": "airia"
- },
- {
-  "ats": "greenhouse",
   "fails": 0,
   "name": "Andesite",
   "slug": "andesite"
@@ -39595,7 +39571,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 1,
   "name": "Caribou Financial",
   "slug": "caribou"
  },
@@ -39754,12 +39730,6 @@
   "fails": 0,
   "name": "Gensyn",
   "slug": "gensyn"
- },
- {
-  "ats": "greenhouse",
-  "fails": 52,
-  "name": "GetWhys",
-  "slug": "getwhys"
  },
  {
   "ats": "greenhouse",
@@ -42799,7 +42769,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "Reply",
   "slug": "reply"
  },
@@ -43685,42 +43655,110 @@
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Encore",
   "slug": "encore"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Datarails",
   "slug": "datarails"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "APCO Holdings",
   "slug": "apcoholdings"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Peak Technologies",
   "slug": "peaktechnologies"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Afero",
   "slug": "afero"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Capital Investment Advisors",
   "slug": "investment"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Agile Global Solutions, Inc",
   "slug": "agileglobalsolutionsinc"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Connexions Data Inc",
   "slug": "connexionsdatainc"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Patient Funding Alternatives",
+  "slug": "patientfundingalternatives"
+ },
+ {
+  "ats": "lever",
+  "name": "Kpler",
+  "slug": "kpler"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Telligen Tech, Inc",
+  "slug": "telligentechinc"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "E-Solutions, Inc.",
+  "slug": "esolutionsinc"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "ASCII Group LLC",
+  "slug": "asciigroupllc"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Fox",
+  "slug": "fox"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Huber + Suhner AG",
+  "slug": "hubersuhnerag"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "LOTTE BIOLOGICS USA, LLC",
+  "slug": "lottebiologicsusallc"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Icarus",
+  "slug": "icarus"
+ },
+ {
+  "ats": "lever",
+  "name": "Ataccama",
+  "slug": "ataccama"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "EverQuote",
+  "slug": "everquote"
+ },
+ {
+  "ats": "lever",
+  "name": "Korro Bio",
+  "slug": "korrobio"
  }
 ]
