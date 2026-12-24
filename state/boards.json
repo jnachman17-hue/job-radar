@@ -5599,7 +5599,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 0,
+  "fails": 6,
   "name": "montu-uk",
   "slug": "montu-uk"
  },
@@ -12574,12 +12574,6 @@
   "fails": 0,
   "name": "lyrebird-health",
   "slug": "lyrebird-health"
- },
- {
-  "ats": "ashby",
-  "fails": 26,
-  "name": "magic.dev",
-  "slug": "magic.dev"
  },
  {
   "ats": "ashby",
@@ -20779,12 +20773,6 @@
  },
  {
   "ats": "ashby",
-  "fails": 47,
-  "name": "Refer",
-  "slug": "Refer"
- },
- {
-  "ats": "ashby",
   "fails": 0,
   "name": "relevanceai",
   "slug": "relevanceai"
@@ -26029,7 +26017,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "boxlunch",
   "slug": "boxlunch"
  },
@@ -26089,7 +26077,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "brillio-2",
   "slug": "brillio-2"
  },
@@ -26257,7 +26245,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "megaport",
   "slug": "megaport"
  },
@@ -26269,7 +26257,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "avalerehealth",
   "slug": "avalerehealth"
  },
@@ -26335,7 +26323,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "aledade",
   "slug": "aledade"
  },
@@ -26347,7 +26335,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "jumpcloud",
   "slug": "jumpcloud"
  },
@@ -26365,13 +26353,13 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "bisnow",
   "slug": "bisnow"
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "bounteous",
   "slug": "bounteous"
  },
@@ -26467,7 +26455,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "valiantys",
   "slug": "valiantys"
  },
@@ -26527,7 +26515,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "offchainlabs",
   "slug": "offchainlabs"
  },
@@ -29308,12 +29296,6 @@
   "fails": 0,
   "name": "Alamar Biosciences",
   "slug": "alamarbiosciences"
- },
- {
-  "ats": "greenhouse",
-  "fails": 27,
-  "name": "Altana ",
-  "slug": "altanaai"
  },
  {
   "ats": "greenhouse",
@@ -43769,6 +43751,7 @@
  },
  {
   "ats": "workday",
+  "fails": 0,
   "host": "ceritypartners.wd12.myworkdayjobs.com",
   "name": "Cerity Partners",
   "site": "CeritypartnersCareers",
@@ -43776,6 +43759,7 @@
  },
  {
   "ats": "workday",
+  "fails": 0,
   "host": "walshgroup.wd12.myworkdayjobs.com",
   "name": "Walsh Group",
   "site": "Walshgroup",
@@ -43783,92 +43767,257 @@
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "APM Terminals",
   "slug": "apmterminals"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "WovenLight",
   "slug": "wovenlight"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "CACI",
   "slug": "caci"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Landmark Properties",
   "slug": "landmarkproperties"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Reform",
   "slug": "reform"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Hobbes",
   "slug": "hobbes"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Vast",
   "slug": "vast"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "ConvenientMD",
   "slug": "convenientmd"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Brookfield Properties",
   "slug": "brookfieldproperties"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Bright Machines",
   "slug": "brightmachines"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "EssilorLuxottica",
   "slug": "essilorluxottica"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Butterfly Network",
   "slug": "butterflynetwork"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Parity",
   "slug": "parity"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "InvoiceCloud",
   "slug": "invoicecloud"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Sharp Electronics",
   "slug": "sharpelectronics"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Brindley Engineering",
   "slug": "brindleyengineering"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "A to Z Media",
   "slug": "atozmedia"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Sparks Group",
   "slug": "sparksgroup"
+ },
+ {
+  "ats": "ashby",
+  "name": "Shield",
+  "slug": "shield"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Spectrum",
+  "slug": "spectrum"
+ },
+ {
+  "ats": "ashby",
+  "name": "Confidential",
+  "slug": "confidential"
+ },
+ {
+  "ats": "lever",
+  "name": "Jobgether",
+  "slug": "jobgether"
+ },
+ {
+  "ats": "lever",
+  "name": "WisdomTree",
+  "slug": "wisdomtree"
+ },
+ {
+  "ats": "lever",
+  "name": "Simulmedia",
+  "slug": "simulmedia"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Profit Recovery Partners",
+  "slug": "profitrecoverypartners"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Blue Sky Innovators",
+  "slug": "blueskyinnovators"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Veolia",
+  "slug": "veolia"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "PrimeLending",
+  "slug": "primelending"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Four Seasons",
+  "slug": "fourseasons"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Riverside Payments",
+  "slug": "riversidepayments"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Genesis Capital",
+  "slug": "genesis"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Owl Labs",
+  "slug": "owllabs"
+ },
+ {
+  "ats": "lever",
+  "name": "FitzMark",
+  "slug": "fitzmark"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "CVHCare",
+  "slug": "cvhcare"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Learning Arts",
+  "slug": "learningarts"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Divergent",
+  "slug": "divergent"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Alethea",
+  "slug": "alethea"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Derex Technologies Inc",
+  "slug": "derextechnologiesinc"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Teklysium Inc",
+  "slug": "teklysiuminc"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Tessera Therapeutics",
+  "slug": "tesseratherapeutics"
+ },
+ {
+  "ats": "workday",
+  "host": "accelentertainment.wd12.myworkdayjobs.com",
+  "name": "Accel Entertainment",
+  "site": "Accelentertainment_Careers",
+  "tenant": "accelentertainment"
+ },
+ {
+  "ats": "lever",
+  "name": "Loadsmart",
+  "slug": "loadsmart"
+ },
+ {
+  "ats": "ashby",
+  "name": "PactFi",
+  "slug": "pactfi"
+ },
+ {
+  "ats": "ashby",
+  "name": "Blee",
+  "slug": "blee"
+ },
+ {
+  "ats": "ashby",
+  "name": "Stable Rock",
+  "slug": "stable-rock"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "LA28",
+  "slug": "la28"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Smith Douglas Homes",
+  "slug": "smithdouglashomes"
  }
 ]
