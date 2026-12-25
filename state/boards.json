@@ -14353,12 +14353,6 @@
  },
  {
   "ats": "ashby",
-  "fails": 83,
-  "name": "icon",
-  "slug": "icon"
- },
- {
-  "ats": "ashby",
   "fails": 0,
   "name": "ignite-reading",
   "slug": "ignite-reading"
@@ -15247,7 +15241,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 6,
+  "fails": 47,
   "name": "delphi",
   "slug": "delphi"
  },
@@ -26239,7 +26233,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "avalerehealth",
   "slug": "avalerehealth"
  },
@@ -41521,7 +41515,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 22,
+  "fails": 63,
   "name": "Golden Pet Brands",
   "slug": "goldenpetbrands"
  },
@@ -44167,97 +44161,166 @@
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Virtual Networx",
   "slug": "virtualnetworx"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Barbaricum",
   "slug": "barbaricum"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Cents",
   "slug": "cents"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Terawatt Infrastructure",
   "slug": "terawattinfrastructure"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Career Consulting Partners",
   "slug": "careerconsultingpartners"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Beach House Group",
   "slug": "beachhousegroup"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Rangeview Inc.",
   "slug": "rangeviewinc"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Precede",
   "slug": "precede"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "IDT",
   "slug": "idt"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Peerless Industries",
   "slug": "peerlessindustries"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Wallace Electric",
   "slug": "wallaceelectric"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "CastleOak Securities, L.P.",
   "slug": "castleoaksecurities"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Keystone Management",
   "slug": "keystone"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Armstrong Transport Group",
   "slug": "armstrongtransportgroup"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Harbinger Motors",
   "slug": "harbingermotors"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Seer Group",
   "slug": "seer"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Good Eggs",
   "slug": "goodeggs"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Charter Impact",
   "slug": "charter-impact"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Builders FirstSource",
   "slug": "buildersfirstsource"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "News Corp",
+  "slug": "newscorp"
+ },
+ {
+  "ats": "lever",
+  "name": "Smarsh",
+  "slug": "smarsh"
+ },
+ {
+  "ats": "lever",
+  "name": "Window Nation",
+  "slug": "windownation"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Cie",
+  "slug": "cie"
+ },
+ {
+  "ats": "ashby",
+  "name": "Solana Labs",
+  "slug": "solanalabs"
+ },
+ {
+  "ats": "ashby",
+  "name": "Standard Bots",
+  "slug": "standardbots"
+ },
+ {
+  "ats": "lever",
+  "name": "Vesync",
+  "slug": "vesync"
+ },
+ {
+  "ats": "lever",
+  "name": "CrossCountry Consulting",
+  "slug": "crosscountry-consulting"
+ },
+ {
+  "ats": "lever",
+  "name": "Cuningham",
+  "slug": "cuningham"
+ },
+ {
+  "ats": "lever",
+  "name": "enGene",
+  "slug": "engene"
  }
 ]
