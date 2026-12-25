@@ -5599,12 +5599,6 @@
  },
  {
   "ats": "ashby",
-  "fails": 47,
-  "name": "montu-uk",
-  "slug": "montu-uk"
- },
- {
-  "ats": "ashby",
   "fails": 0,
   "name": "netwealth",
   "slug": "netwealth"
@@ -8920,12 +8914,6 @@
   "fails": 0,
   "name": "CloudZero",
   "slug": "CloudZero"
- },
- {
-  "ats": "ashby",
-  "fails": 39,
-  "name": "creditgenie",
-  "slug": "creditgenie"
  },
  {
   "ats": "ashby",
@@ -14365,7 +14353,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 12,
+  "fails": 83,
   "name": "icon",
   "slug": "icon"
  },
@@ -15259,7 +15247,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 0,
+  "fails": 6,
   "name": "delphi",
   "slug": "delphi"
  },
@@ -18016,12 +18004,6 @@
   "fails": 0,
   "name": "idler",
   "slug": "idler"
- },
- {
-  "ats": "ashby",
-  "fails": 41,
-  "name": "infinite",
-  "slug": "infinite"
  },
  {
   "ats": "ashby",
@@ -41539,7 +41521,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 22,
   "name": "Golden Pet Brands",
   "slug": "goldenpetbrands"
  },
@@ -43893,7 +43875,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "Jobgether",
   "slug": "jobgether"
  },
@@ -44051,6 +44033,7 @@
  },
  {
   "ats": "workday",
+  "fails": 0,
   "host": "embecta.wd1.myworkdayjobs.com",
   "name": "embecta",
   "site": "EmbectaCareers",
@@ -44058,107 +44041,223 @@
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Sila",
   "slug": "sila"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Prudentia Sciences",
   "slug": "prudentia-sciences"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Experient",
   "slug": "experient"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Nleague Services Inc",
   "slug": "nleagueservicesinc"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "BBR Partners",
   "slug": "bbrpartners"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Mount Thor",
   "slug": "mount-thor"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "nitra",
   "slug": "nitra"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Auzo",
   "slug": "auzo"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Forge Atomics",
   "slug": "forgeatomics"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "A Place Called Home",
   "slug": "aplacecalledhome"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Rennscot MFG",
   "slug": "rennscotmfg"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "REDICA Systems",
   "slug": "redicasystems"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Lunar Energy",
   "slug": "lunarenergy"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Aperto Property Management",
   "slug": "apertopropertymanagement"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Thrive Causemetics",
   "slug": "thrivecausemetics"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "JobStack, Inc.",
   "slug": "jobstackinc"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "mabl",
   "slug": "mabl"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "ARK Infotech Spectrum",
   "slug": "arkinfotechspectrum"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Srinav Inc.",
   "slug": "srinavinc"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "SmartBear",
   "slug": "smartbear"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Personnel Outsource Solutions",
   "slug": "personneloutsourcesolutions"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Virtual Networx",
+  "slug": "virtualnetworx"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Barbaricum",
+  "slug": "barbaricum"
+ },
+ {
+  "ats": "lever",
+  "name": "Cents",
+  "slug": "cents"
+ },
+ {
+  "ats": "lever",
+  "name": "Terawatt Infrastructure",
+  "slug": "terawattinfrastructure"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Career Consulting Partners",
+  "slug": "careerconsultingpartners"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Beach House Group",
+  "slug": "beachhousegroup"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Rangeview Inc.",
+  "slug": "rangeviewinc"
+ },
+ {
+  "ats": "lever",
+  "name": "Precede",
+  "slug": "precede"
+ },
+ {
+  "ats": "lever",
+  "name": "IDT",
+  "slug": "idt"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Peerless Industries",
+  "slug": "peerlessindustries"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Wallace Electric",
+  "slug": "wallaceelectric"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "CastleOak Securities, L.P.",
+  "slug": "castleoaksecurities"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Keystone Management",
+  "slug": "keystone"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Armstrong Transport Group",
+  "slug": "armstrongtransportgroup"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Harbinger Motors",
+  "slug": "harbingermotors"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Seer Group",
+  "slug": "seer"
+ },
+ {
+  "ats": "lever",
+  "name": "Good Eggs",
+  "slug": "goodeggs"
+ },
+ {
+  "ats": "lever",
+  "name": "Charter Impact",
+  "slug": "charter-impact"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Builders FirstSource",
+  "slug": "buildersfirstsource"
  }
 ]
