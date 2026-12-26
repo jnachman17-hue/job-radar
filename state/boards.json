@@ -15241,12 +15241,6 @@
  },
  {
   "ats": "ashby",
-  "fails": 47,
-  "name": "delphi",
-  "slug": "delphi"
- },
- {
-  "ats": "ashby",
   "fails": 0,
   "name": "dex",
   "slug": "dex"
@@ -19675,7 +19669,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 0,
+  "fails": 6,
   "name": "Rezi",
   "slug": "Rezi"
  },
@@ -26233,7 +26227,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "avalerehealth",
   "slug": "avalerehealth"
  },
@@ -41515,12 +41509,6 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 63,
-  "name": "Golden Pet Brands",
-  "slug": "goldenpetbrands"
- },
- {
-  "ats": "greenhouse",
   "fails": 0,
   "name": "Groma",
   "slug": "groma"
@@ -44027,7 +44015,7 @@
  },
  {
   "ats": "workday",
-  "fails": 0,
+  "fails": 3,
   "host": "embecta.wd1.myworkdayjobs.com",
   "name": "embecta",
   "site": "EmbectaCareers",
@@ -44275,52 +44263,117 @@
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "News Corp",
   "slug": "newscorp"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Smarsh",
   "slug": "smarsh"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Window Nation",
   "slug": "windownation"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Cie",
   "slug": "cie"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Solana Labs",
   "slug": "solanalabs"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Standard Bots",
   "slug": "standardbots"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Vesync",
   "slug": "vesync"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "CrossCountry Consulting",
   "slug": "crosscountry-consulting"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Cuningham",
   "slug": "cuningham"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "enGene",
   "slug": "engene"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Agilysys",
+  "slug": "agilysys"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Leland Saylor Associates",
+  "slug": "lelandsaylorassociates"
+ },
+ {
+  "ats": "lever",
+  "name": "Molten Industries",
+  "slug": "moltenindustries"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "CBRE HV",
+  "slug": "cbre-hv"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Picnic",
+  "slug": "picnic"
+ },
+ {
+  "ats": "lever",
+  "name": "The People Brand",
+  "slug": "thepeoplebrand"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Canonical",
+  "slug": "canonical"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Crunch Fitness",
+  "slug": "crunchfitness"
+ },
+ {
+  "ats": "ashby",
+  "name": "Comun",
+  "slug": "comun"
+ },
+ {
+  "ats": "ashby",
+  "name": "Sunset Studios",
+  "slug": "sunset-studios"
+ },
+ {
+  "ats": "lever",
+  "name": "Convergent Research",
+  "slug": "convergentresearch"
  }
 ]
