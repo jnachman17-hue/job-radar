@@ -19669,12 +19669,6 @@
  },
  {
   "ats": "ashby",
-  "fails": 40,
-  "name": "Rezi",
-  "slug": "Rezi"
- },
- {
-  "ats": "ashby",
   "fails": 0,
   "name": "RWA.xyz",
   "slug": "RWA.xyz"
@@ -26359,7 +26353,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "nium",
   "slug": "nium"
  },
@@ -43923,7 +43917,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "FitzMark",
   "slug": "fitzmark"
  },
@@ -44389,27 +44383,57 @@
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Milltown Partners",
   "slug": "milltownpartners"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Raptive",
   "slug": "raptive"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Securitas Security Services USA, Inc.",
   "slug": "securitassecurityservicesusainc"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "arcee.ai",
   "slug": "arceeai"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Decima International",
   "slug": "decimainternational"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "LEE KUM KEE",
+  "slug": "leekumkee"
+ },
+ {
+  "ats": "lever",
+  "name": "Scholar Rock",
+  "slug": "scholarrock"
+ },
+ {
+  "ats": "lever",
+  "name": "JVS Boston",
+  "slug": "jvs-boston"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Jayes Tech LLC",
+  "slug": "jayestechllc"
+ },
+ {
+  "ats": "lever",
+  "name": "The Fynder Group",
+  "slug": "thefyndergroup"
  }
 ]
