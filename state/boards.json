@@ -973,7 +973,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 2,
   "name": "Pulse Healthcare",
   "slug": "pulse"
  },
@@ -25987,7 +25987,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "aogarciaagency",
   "slug": "aogarciaagency"
  },
@@ -26071,7 +26071,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "woven-by-toyota",
   "slug": "woven-by-toyota"
  },
@@ -26083,7 +26083,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 2,
   "name": "ghj",
   "slug": "ghj"
  },
@@ -26161,7 +26161,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "hermeus",
   "slug": "hermeus"
  },
@@ -32749,7 +32749,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 76,
   "name": "Enterpret",
   "slug": "enterpret"
  },
@@ -34789,7 +34789,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 51,
   "name": "Group PMX",
   "slug": "grouppmx"
  },
@@ -40867,7 +40867,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 76,
   "name": "ZetaChain",
   "slug": "zetachain"
  },
@@ -44443,12 +44443,79 @@
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "TransPerfect",
   "slug": "transperfect"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Coates Group",
   "slug": "coatesgroup"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Viral Nation Inc.",
+  "slug": "viralnation"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Harper Group",
+  "slug": "harpergroup"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "MetTel",
+  "slug": "mettel"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Kymera Therapeutics",
+  "slug": "kymeratherapeutics"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Asbury Automotive Group",
+  "slug": "asburyautomotivegroup"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Sun Chemical Corporation",
+  "slug": "sunchemicalcorporation"
+ },
+ {
+  "ats": "lever",
+  "name": "Brighton Jones",
+  "slug": "brightonjones"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Zion Cloud Solutions",
+  "slug": "zioncloudsolutions"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "One IT Corp",
+  "slug": "oneitcorp"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "TechDigital Corporation",
+  "slug": "techdigitalcorporation"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Czinger",
+  "slug": "czinger"
+ },
+ {
+  "ats": "lever",
+  "name": "Extreme Networks",
+  "slug": "extremenetworks"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Senior Benefit Services",
+  "slug": "seniorbenefitservices"
  }
 ]
