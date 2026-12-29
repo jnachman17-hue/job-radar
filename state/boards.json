@@ -275,7 +275,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 12,
+  "fails": 60,
   "name": "Treasury Prime",
   "slug": "treasuryprime"
  },
@@ -13405,7 +13405,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 5,
+  "fails": 53,
   "name": "magicpatterns",
   "slug": "magicpatterns"
  },
@@ -20809,7 +20809,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 5,
+  "fails": 53,
   "name": "scrollmark",
   "slug": "scrollmark"
  },
@@ -28495,7 +28495,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 12,
+  "fails": 60,
   "name": "Nuit\u00e9e",
   "slug": "nuitee"
  },
@@ -32311,7 +32311,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 12,
+  "fails": 60,
   "name": "Ardent",
   "slug": "ardentmc"
  },
@@ -34399,7 +34399,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 12,
+  "fails": 60,
   "name": "PandaDoc",
   "slug": "pandadoc"
  },
@@ -43697,7 +43697,7 @@
  },
  {
   "ats": "workday",
-  "fails": 0,
+  "fails": 1,
   "host": "ceritypartners.wd12.myworkdayjobs.com",
   "name": "Cerity Partners",
   "site": "CeritypartnersCareers",
@@ -44521,27 +44521,82 @@
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Coalition Technologies",
   "slug": "coalition"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "FloQast",
   "slug": "floqast"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Boxbot",
   "slug": "boxbot"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Intermex Wire Transfer",
   "slug": "intermexwiretransfer"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Superior Insurance Partners LLC",
   "slug": "superiorinsurancepartnersllc"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Sage Intacct",
+  "slug": "sageintacct"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Dwight Capital",
+  "slug": "dwight"
+ },
+ {
+  "ats": "ashby",
+  "name": "Akash Network",
+  "slug": "akash-network"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "22nd Century Technologies Inc. ",
+  "slug": "22ndcenturytechnologiesinc"
+ },
+ {
+  "ats": "ashby",
+  "name": "Hammerhead AI",
+  "slug": "hammerhead-ai"
+ },
+ {
+  "ats": "lever",
+  "name": "Collate",
+  "slug": "collate"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Dyntl",
+  "slug": "dyntl"
+ },
+ {
+  "ats": "ashby",
+  "name": "DOT Security",
+  "slug": "dotsecurity"
+ },
+ {
+  "ats": "lever",
+  "name": "Until",
+  "slug": "until"
+ },
+ {
+  "ats": "lever",
+  "name": "Serverfarm",
+  "slug": "serverfarm"
  }
 ]
