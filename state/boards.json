@@ -275,7 +275,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 12,
   "name": "Treasury Prime",
   "slug": "treasuryprime"
  },
@@ -973,7 +973,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 2,
+  "fails": 0,
   "name": "Pulse Healthcare",
   "slug": "pulse"
  },
@@ -13405,7 +13405,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 0,
+  "fails": 5,
   "name": "magicpatterns",
   "slug": "magicpatterns"
  },
@@ -20809,7 +20809,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 0,
+  "fails": 5,
   "name": "scrollmark",
   "slug": "scrollmark"
  },
@@ -25987,7 +25987,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "aogarciaagency",
   "slug": "aogarciaagency"
  },
@@ -26071,7 +26071,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "woven-by-toyota",
   "slug": "woven-by-toyota"
  },
@@ -26083,7 +26083,7 @@
  },
  {
   "ats": "lever",
-  "fails": 2,
+  "fails": 0,
   "name": "ghj",
   "slug": "ghj"
  },
@@ -26161,7 +26161,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "hermeus",
   "slug": "hermeus"
  },
@@ -28495,7 +28495,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 12,
   "name": "Nuit\u00e9e",
   "slug": "nuitee"
  },
@@ -32311,7 +32311,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 12,
   "name": "Ardent",
   "slug": "ardentmc"
  },
@@ -32749,7 +32749,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 76,
+  "fails": 0,
   "name": "Enterpret",
   "slug": "enterpret"
  },
@@ -34399,7 +34399,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 12,
   "name": "PandaDoc",
   "slug": "pandadoc"
  },
@@ -34786,12 +34786,6 @@
   "fails": 0,
   "name": "General Legal ",
   "slug": "generallegalllp"
- },
- {
-  "ats": "greenhouse",
-  "fails": 51,
-  "name": "Group PMX",
-  "slug": "grouppmx"
  },
  {
   "ats": "greenhouse",
@@ -40867,12 +40861,6 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 76,
-  "name": "ZetaChain",
-  "slug": "zetachain"
- },
- {
-  "ats": "greenhouse",
   "fails": 0,
   "name": "Zevia",
   "slug": "zevia"
@@ -44455,67 +44443,105 @@
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Viral Nation Inc.",
   "slug": "viralnation"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Harper Group",
   "slug": "harpergroup"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "MetTel",
   "slug": "mettel"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Kymera Therapeutics",
   "slug": "kymeratherapeutics"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Asbury Automotive Group",
   "slug": "asburyautomotivegroup"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Sun Chemical Corporation",
   "slug": "sunchemicalcorporation"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Brighton Jones",
   "slug": "brightonjones"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Zion Cloud Solutions",
   "slug": "zioncloudsolutions"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "One IT Corp",
   "slug": "oneitcorp"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "TechDigital Corporation",
   "slug": "techdigitalcorporation"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Czinger",
   "slug": "czinger"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Extreme Networks",
   "slug": "extremenetworks"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Senior Benefit Services",
   "slug": "seniorbenefitservices"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Coalition Technologies",
+  "slug": "coalition"
+ },
+ {
+  "ats": "lever",
+  "name": "FloQast",
+  "slug": "floqast"
+ },
+ {
+  "ats": "lever",
+  "name": "Boxbot",
+  "slug": "boxbot"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Intermex Wire Transfer",
+  "slug": "intermexwiretransfer"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Superior Insurance Partners LLC",
+  "slug": "superiorinsurancepartnersllc"
  }
 ]
