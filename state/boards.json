@@ -15037,7 +15037,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 5,
+  "fails": 50,
   "name": "asteriAI",
   "slug": "asteriAI"
  },
@@ -17323,7 +17323,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 5,
+  "fails": 50,
   "name": "tomo.ai",
   "slug": "tomo.ai"
  },
@@ -20233,7 +20233,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 5,
+  "fails": 50,
   "name": "composite",
   "slug": "composite"
  },
@@ -26197,7 +26197,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "saviynt",
   "slug": "saviynt"
  },
@@ -26413,7 +26413,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "aeratechnology",
   "slug": "aeratechnology"
  },
@@ -26653,7 +26653,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "truetandem",
   "slug": "truetandem"
  },
@@ -32161,7 +32161,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 13,
+  "fails": 58,
   "name": "TribalScale",
   "slug": "tribalscale"
  },
@@ -39805,7 +39805,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 45,
   "name": "RelationalAI",
   "slug": "relationalai"
  },
@@ -40855,7 +40855,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "roshalimaging",
   "slug": "roshalimaging"
  },
@@ -42739,7 +42739,7 @@
  },
  {
   "ats": "lever",
-  "fails": 1,
+  "fails": 0,
   "name": "Equativ",
   "slug": "equativ"
  },
@@ -44575,17 +44575,55 @@
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "NOW CFO",
   "slug": "nowcfo"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Mangrove Management Partners",
   "slug": "mangrovemanagementpartners"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "3MP Atlanta",
   "slug": "3mpatlanta"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Saint-Gobain",
+  "slug": "saintgobain"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Brilliant Infotech Inc.",
+  "slug": "brilliantinfotechinc"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Old Second National Bank",
+  "slug": "oldsecondnationalbank"
+ },
+ {
+  "ats": "lever",
+  "name": "PMA Consultants",
+  "slug": "pmaconsultants"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Longroad Energy Management, LLC",
+  "slug": "longroadenergymanagementllc"
+ },
+ {
+  "ats": "lever",
+  "name": "Walker Consultants",
+  "slug": "walkerconsultants"
+ },
+ {
+  "ats": "ashby",
+  "name": "Impact Networking",
+  "slug": "impact-networking"
  }
 ]
