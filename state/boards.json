@@ -274,12 +274,6 @@
   "slug": "unit"
  },
  {
-  "ats": "greenhouse",
-  "fails": 60,
-  "name": "Treasury Prime",
-  "slug": "treasuryprime"
- },
- {
   "ats": "ashby",
   "fails": 0,
   "name": "Column",
@@ -13405,12 +13399,6 @@
  },
  {
   "ats": "ashby",
-  "fails": 53,
-  "name": "magicpatterns",
-  "slug": "magicpatterns"
- },
- {
-  "ats": "ashby",
   "fails": 0,
   "name": "manex",
   "slug": "manex"
@@ -15049,7 +15037,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 0,
+  "fails": 5,
   "name": "asteriAI",
   "slug": "asteriAI"
  },
@@ -17335,7 +17323,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 0,
+  "fails": 5,
   "name": "tomo.ai",
   "slug": "tomo.ai"
  },
@@ -20245,7 +20233,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 0,
+  "fails": 5,
   "name": "composite",
   "slug": "composite"
  },
@@ -20806,12 +20794,6 @@
   "fails": 0,
   "name": "Scholarly",
   "slug": "Scholarly"
- },
- {
-  "ats": "ashby",
-  "fails": 53,
-  "name": "scrollmark",
-  "slug": "scrollmark"
  },
  {
   "ats": "ashby",
@@ -26215,7 +26197,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "saviynt",
   "slug": "saviynt"
  },
@@ -26431,7 +26413,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "aeratechnology",
   "slug": "aeratechnology"
  },
@@ -26671,7 +26653,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "truetandem",
   "slug": "truetandem"
  },
@@ -28492,12 +28474,6 @@
   "fails": 0,
   "name": "Mixpanel",
   "slug": "mixpanel"
- },
- {
-  "ats": "greenhouse",
-  "fails": 60,
-  "name": "Nuit\u00e9e",
-  "slug": "nuitee"
  },
  {
   "ats": "greenhouse",
@@ -32185,7 +32161,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 13,
   "name": "TribalScale",
   "slug": "tribalscale"
  },
@@ -32308,12 +32284,6 @@
   "fails": 0,
   "name": "Amperity",
   "slug": "amperity"
- },
- {
-  "ats": "greenhouse",
-  "fails": 60,
-  "name": "Ardent",
-  "slug": "ardentmc"
  },
  {
   "ats": "greenhouse",
@@ -34396,12 +34366,6 @@
   "fails": 0,
   "name": "Orca Security",
   "slug": "orcasecurity"
- },
- {
-  "ats": "greenhouse",
-  "fails": 60,
-  "name": "PandaDoc",
-  "slug": "pandadoc"
  },
  {
   "ats": "greenhouse",
@@ -40891,7 +40855,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "roshalimaging",
   "slug": "roshalimaging"
  },
@@ -42775,7 +42739,7 @@
  },
  {
   "ats": "lever",
-  "fails": 0,
+  "fails": 1,
   "name": "Equativ",
   "slug": "equativ"
  },
@@ -43697,7 +43661,7 @@
  },
  {
   "ats": "workday",
-  "fails": 1,
+  "fails": 0,
   "host": "ceritypartners.wd12.myworkdayjobs.com",
   "name": "Cerity Partners",
   "site": "CeritypartnersCareers",
@@ -44551,52 +44515,77 @@
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Sage Intacct",
   "slug": "sageintacct"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Dwight Capital",
   "slug": "dwight"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Akash Network",
   "slug": "akash-network"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "22nd Century Technologies Inc. ",
   "slug": "22ndcenturytechnologiesinc"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Hammerhead AI",
   "slug": "hammerhead-ai"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Collate",
   "slug": "collate"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Dyntl",
   "slug": "dyntl"
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "DOT Security",
   "slug": "dotsecurity"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Until",
   "slug": "until"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Serverfarm",
   "slug": "serverfarm"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "NOW CFO",
+  "slug": "nowcfo"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Mangrove Management Partners",
+  "slug": "mangrovemanagementpartners"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "3MP Atlanta",
+  "slug": "3mpatlanta"
  }
 ]
