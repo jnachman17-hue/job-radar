@@ -1,7 +1,7 @@
 [
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 13,
   "name": "Kalshi",
   "slug": "kalshi"
  },
@@ -6109,7 +6109,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 11,
+  "fails": 76,
   "name": "kirin",
   "slug": "kirin"
  },
@@ -13585,7 +13585,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 0,
+  "fails": 5,
   "name": "protegrity",
   "slug": "protegrity"
  },
@@ -17269,7 +17269,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 5,
+  "fails": 70,
   "name": "syndica",
   "slug": "syndica"
  },
@@ -17761,7 +17761,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 24,
+  "fails": 89,
   "name": "doe",
   "slug": "doe"
  },
@@ -27649,12 +27649,6 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 59,
-  "name": "F. Schumacher & Co.",
-  "slug": "fschumacherco"
- },
- {
-  "ats": "greenhouse",
   "fails": 0,
   "name": "Greenpoint Technologies",
   "slug": "greenpointtechnologies"
@@ -29101,7 +29095,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 13,
   "name": "Aylo Health",
   "slug": "eagleslandinghealth"
  },
@@ -34579,7 +34573,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 13,
   "name": "Branch Metrics",
   "slug": "branchmetrics"
  },
@@ -38329,7 +38323,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 13,
   "name": "Teravision Technologies",
   "slug": "teravision"
  },
@@ -39037,7 +39031,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 13,
   "name": "Sama",
   "slug": "samainc"
  },
@@ -39316,12 +39310,6 @@
   "fails": 0,
   "name": "American Museum of Natural History",
   "slug": "amnh"
- },
- {
-  "ats": "greenhouse",
-  "fails": 59,
-  "name": "Apartment Therapy Media",
-  "slug": "apartmenttherapymedia"
  },
  {
   "ats": "greenhouse",
@@ -40477,7 +40465,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 13,
   "name": "Mighty",
   "slug": "mighty"
  },
@@ -41701,12 +41689,6 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 58,
-  "name": "AffirmedRx, PBC",
-  "slug": "affirmedrxpbc"
- },
- {
-  "ats": "greenhouse",
   "fails": 0,
   "name": "Agency Eight",
   "slug": "agencyeight"
@@ -42139,12 +42121,6 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 58,
-  "name": "CB Insights",
-  "slug": "cbinsights"
- },
- {
-  "ats": "greenhouse",
   "fails": 0,
   "name": "Central California Alliance for Health",
   "slug": "ccah"
@@ -42421,12 +42397,6 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 59,
-  "name": "Pzena Investment Management",
-  "slug": "pzenainvestmentmanagement"
- },
- {
-  "ats": "greenhouse",
   "fails": 0,
   "name": "RTW Foundation",
   "slug": "rtwfoundation"
@@ -42466,12 +42436,6 @@
   "fails": 0,
   "name": "Sweeney Merrigan",
   "slug": "sweeneymerriganlaw"
- },
- {
-  "ats": "greenhouse",
-  "fails": 59,
-  "name": "Swing Education",
-  "slug": "swingeducation"
  },
  {
   "ats": "greenhouse",
@@ -42877,7 +42841,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 18,
+  "fails": 37,
   "name": "Honest Networks",
   "slug": "honestnetworks"
  },
@@ -44643,21 +44607,25 @@
  },
  {
   "ats": "ashby",
+  "fails": 0,
   "name": "Northwood Space",
   "slug": "northwoodspace"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Markforged",
   "slug": "markforged"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Paper Source",
   "slug": "papersource"
  },
  {
   "ats": "workday",
+  "fails": 0,
   "host": "brynmawr.wd12.myworkdayjobs.com",
   "name": "Bryn Mawr",
   "site": "External",
@@ -44665,9 +44633,30 @@
  },
  {
   "ats": "workday",
+  "fails": 0,
   "host": "zekelman.wd12.myworkdayjobs.com",
   "name": "Zekelman",
   "site": "Careers",
   "tenant": "zekelman"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Trigyn Technologies, Inc.",
+  "slug": "trigyntechnologiesinc"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Stone Management",
+  "slug": "stone"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Pro-Serv",
+  "slug": "proserv"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Intercorp USA",
+  "slug": "intercorpusa"
  }
 ]
