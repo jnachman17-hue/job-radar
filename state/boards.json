@@ -1,7 +1,7 @@
 [
  {
   "ats": "greenhouse",
-  "fails": 13,
+  "fails": 61,
   "name": "Kalshi",
   "slug": "kalshi"
  },
@@ -6106,12 +6106,6 @@
   "fails": 0,
   "name": "jane",
   "slug": "jane"
- },
- {
-  "ats": "ashby",
-  "fails": 76,
-  "name": "kirin",
-  "slug": "kirin"
  },
  {
   "ats": "ashby",
@@ -13585,7 +13579,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 5,
+  "fails": 53,
   "name": "protegrity",
   "slug": "protegrity"
  },
@@ -17269,12 +17263,6 @@
  },
  {
   "ats": "ashby",
-  "fails": 70,
-  "name": "syndica",
-  "slug": "syndica"
- },
- {
-  "ats": "ashby",
   "fails": 0,
   "name": "tabulabio",
   "slug": "tabulabio"
@@ -17758,12 +17746,6 @@
   "fails": 0,
   "name": "dentology",
   "slug": "dentology"
- },
- {
-  "ats": "ashby",
-  "fails": 89,
-  "name": "doe",
-  "slug": "doe"
  },
  {
   "ats": "ashby",
@@ -29095,7 +29077,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 13,
+  "fails": 61,
   "name": "Aylo Health",
   "slug": "eagleslandinghealth"
  },
@@ -34573,7 +34555,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 13,
+  "fails": 61,
   "name": "Branch Metrics",
   "slug": "branchmetrics"
  },
@@ -38323,7 +38305,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 13,
+  "fails": 61,
   "name": "Teravision Technologies",
   "slug": "teravision"
  },
@@ -39031,7 +39013,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 13,
+  "fails": 60,
   "name": "Sama",
   "slug": "samainc"
  },
@@ -40465,7 +40447,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 13,
+  "fails": 61,
   "name": "Mighty",
   "slug": "mighty"
  },
@@ -42841,7 +42823,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 37,
+  "fails": 75,
   "name": "Honest Networks",
   "slug": "honestnetworks"
  },
@@ -44641,22 +44623,61 @@
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Trigyn Technologies, Inc.",
   "slug": "trigyntechnologiesinc"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Stone Management",
   "slug": "stone"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Pro-Serv",
   "slug": "proserv"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Intercorp USA",
   "slug": "intercorpusa"
+ },
+ {
+  "ats": "lever",
+  "name": "Summit Wash Holdings",
+  "slug": "summitwashholdings"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Wellstar",
+  "slug": "wellstar"
+ },
+ {
+  "ats": "lever",
+  "name": "TACT",
+  "slug": "tact"
+ },
+ {
+  "ats": "lever",
+  "name": "CFGI",
+  "slug": "cfgi"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Limiting Factor Group",
+  "slug": "limitingfactorgroup"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "viaPhoton",
+  "slug": "viaphoton"
+ },
+ {
+  "ats": "lever",
+  "name": "Irca Group",
+  "slug": "ircagroup"
  }
 ]
