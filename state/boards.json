@@ -1,11 +1,5 @@
 [
  {
-  "ats": "greenhouse",
-  "fails": 61,
-  "name": "Kalshi",
-  "slug": "kalshi"
- },
- {
   "ats": "smartrecruiters",
   "fails": 0,
   "name": "StepStone Group",
@@ -13,7 +7,7 @@
  },
  {
   "ats": "workday",
-  "fails": 0,
+  "fails": 2,
   "host": "morningstar.wd5.myworkdayjobs.com",
   "name": "Morningstar",
   "site": "Morningstar",
@@ -213,7 +207,7 @@
  },
  {
   "ats": "workday",
-  "fails": 0,
+  "fails": 4,
   "host": "broadridge.wd5.myworkdayjobs.com",
   "name": "Broadridge",
   "site": "Careers",
@@ -13579,12 +13573,6 @@
  },
  {
   "ats": "ashby",
-  "fails": 53,
-  "name": "protegrity",
-  "slug": "protegrity"
- },
- {
-  "ats": "ashby",
   "fails": 0,
   "name": "qualytics",
   "slug": "qualytics"
@@ -14515,7 +14503,7 @@
  },
  {
   "ats": "ashby",
-  "fails": 0,
+  "fails": 5,
   "name": "nollahealth",
   "slug": "nollahealth"
  },
@@ -29077,12 +29065,6 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 61,
-  "name": "Aylo Health",
-  "slug": "eagleslandinghealth"
- },
- {
-  "ats": "greenhouse",
   "fails": 0,
   "name": "EBANX",
   "slug": "ebanx"
@@ -32671,7 +32653,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 13,
   "name": "Enterpret",
   "slug": "enterpret"
  },
@@ -34552,12 +34534,6 @@
   "fails": 0,
   "name": "Boostlingo",
   "slug": "boostlingo"
- },
- {
-  "ats": "greenhouse",
-  "fails": 61,
-  "name": "Branch Metrics",
-  "slug": "branchmetrics"
  },
  {
   "ats": "greenhouse",
@@ -37723,7 +37699,7 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 0,
+  "fails": 13,
   "name": "Centessa Pharmaceuticals, a wholly owned subsidiary of Eli Lilly and Company ",
   "slug": "centessapharmaceuticalsinc"
  },
@@ -38302,12 +38278,6 @@
   "fails": 0,
   "name": "Technergetics",
   "slug": "technergetics"
- },
- {
-  "ats": "greenhouse",
-  "fails": 61,
-  "name": "Teravision Technologies",
-  "slug": "teravision"
  },
  {
   "ats": "greenhouse",
@@ -39010,12 +38980,6 @@
   "fails": 0,
   "name": "Gladly",
   "slug": "sagansystems"
- },
- {
-  "ats": "greenhouse",
-  "fails": 60,
-  "name": "Sama",
-  "slug": "samainc"
  },
  {
   "ats": "greenhouse",
@@ -40444,12 +40408,6 @@
   "fails": 0,
   "name": "Medeloop",
   "slug": "medeloop"
- },
- {
-  "ats": "greenhouse",
-  "fails": 61,
-  "name": "Mighty",
-  "slug": "mighty"
  },
  {
   "ats": "greenhouse",
@@ -42823,12 +42781,6 @@
  },
  {
   "ats": "greenhouse",
-  "fails": 75,
-  "name": "Honest Networks",
-  "slug": "honestnetworks"
- },
- {
-  "ats": "greenhouse",
   "fails": 0,
   "name": "Apex Technology",
   "slug": "apex"
@@ -43095,7 +43047,7 @@
  },
  {
   "ats": "workday",
-  "fails": 0,
+  "fails": 2,
   "host": "travelers.wd5.myworkdayjobs.com",
   "name": "Travelers",
   "site": "External",
@@ -43877,7 +43829,7 @@
  },
  {
   "ats": "workday",
-  "fails": 0,
+  "fails": 4,
   "host": "embecta.wd1.myworkdayjobs.com",
   "name": "embecta",
   "site": "EmbectaCareers",
@@ -44647,37 +44599,59 @@
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Summit Wash Holdings",
   "slug": "summitwashholdings"
  },
  {
   "ats": "smartrecruiters",
+  "fails": 0,
   "name": "Wellstar",
   "slug": "wellstar"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "TACT",
   "slug": "tact"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "CFGI",
   "slug": "cfgi"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "Limiting Factor Group",
   "slug": "limitingfactorgroup"
  },
  {
   "ats": "greenhouse",
+  "fails": 0,
   "name": "viaPhoton",
   "slug": "viaphoton"
  },
  {
   "ats": "lever",
+  "fails": 0,
   "name": "Irca Group",
   "slug": "ircagroup"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Eastridge Workforce Solutions",
+  "slug": "eastridgeworkforcesolutions"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "GoodwinRecruiting",
+  "slug": "goodwinrecruiting"
+ },
+ {
+  "ats": "smartrecruiters",
+  "name": "Frasco Inc",
+  "slug": "frascoinc"
  }
 ]
